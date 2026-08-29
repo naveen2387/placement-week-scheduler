@@ -1,0 +1,202 @@
+[
+  {
+    "room_id": "R101",
+    "capacity_panels": 2,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R102",
+    "capacity_panels": 2,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R103",
+    "capacity_panels": 4,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R104",
+    "capacity_panels": 3,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R105",
+    "capacity_panels": 3,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R201",
+    "capacity_panels": 3,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R202",
+    "capacity_panels": 2,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R203",
+    "capacity_panels": 2,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R204",
+    "capacity_panels": 5,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R205",
+    "capacity_panels": 2,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R301",
+    "capacity_panels": 2,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R302",
+    "capacity_panels": 2,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R303",
+    "capacity_panels": 3,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R304",
+    "capacity_panels": 3,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R305",
+    "capacity_panels": 2,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R401",
+    "capacity_panels": 3,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R402",
+    "capacity_panels": 5,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R403",
+    "capacity_panels": 3,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R404",
+    "capacity_panels": 5,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "room_id": "R405",
+    "capacity_panels": 4,
+    "available_days": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+]

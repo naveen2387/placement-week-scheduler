@@ -1,0 +1,628 @@
+[
+  {
+    "company_id": "C001",
+    "name": "MassRecruiter 1",
+    "day": 1,
+    "priority_tier": 1,
+    "panels": 4,
+    "interview_duration_min": 30,
+    "cgpa_cutoff": 6.6,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 80,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE",
+      "MECH",
+      "EEE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C002",
+    "name": "MassRecruiter 2",
+    "day": 1,
+    "priority_tier": 1,
+    "panels": 8,
+    "interview_duration_min": 30,
+    "cgpa_cutoff": 6.3,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 79,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE",
+      "MECH",
+      "EEE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C003",
+    "name": "MassRecruiter 3",
+    "day": 1,
+    "priority_tier": 1,
+    "panels": 5,
+    "interview_duration_min": 30,
+    "cgpa_cutoff": 6.8,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 91,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE",
+      "MECH",
+      "EEE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C004",
+    "name": "MassRecruiter 4",
+    "day": 1,
+    "priority_tier": 1,
+    "panels": 4,
+    "interview_duration_min": 30,
+    "cgpa_cutoff": 6.1,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 76,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE",
+      "MECH",
+      "EEE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C005",
+    "name": "MassRecruiter 5",
+    "day": 1,
+    "priority_tier": 1,
+    "panels": 6,
+    "interview_duration_min": 30,
+    "cgpa_cutoff": 6.7,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 108,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE",
+      "MECH",
+      "EEE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C006",
+    "name": "MassRecruiter 6",
+    "day": 2,
+    "priority_tier": 1,
+    "panels": 6,
+    "interview_duration_min": 30,
+    "cgpa_cutoff": 6.6,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 116,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE",
+      "MECH",
+      "EEE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C007",
+    "name": "MassRecruiter 7",
+    "day": 2,
+    "priority_tier": 1,
+    "panels": 8,
+    "interview_duration_min": 30,
+    "cgpa_cutoff": 6.4,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 94,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE",
+      "MECH",
+      "EEE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C008",
+    "name": "MassRecruiter 8",
+    "day": 2,
+    "priority_tier": 1,
+    "panels": 4,
+    "interview_duration_min": 30,
+    "cgpa_cutoff": 6.4,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 110,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE",
+      "MECH",
+      "EEE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C009",
+    "name": "CoreTech 1",
+    "day": 2,
+    "priority_tier": 2,
+    "panels": 4,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.5,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 52,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE"
+    ]
+  },
+  {
+    "company_id": "C010",
+    "name": "CoreTech 2",
+    "day": 2,
+    "priority_tier": 2,
+    "panels": 2,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.7,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 57,
+    "branches_preferred": [
+      "MECH",
+      "ISE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C011",
+    "name": "CoreTech 3",
+    "day": 2,
+    "priority_tier": 2,
+    "panels": 4,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.1,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 41,
+    "branches_preferred": [
+      "CIVIL",
+      "ISE",
+      "CSE"
+    ]
+  },
+  {
+    "company_id": "C012",
+    "name": "CoreTech 4",
+    "day": 2,
+    "priority_tier": 2,
+    "panels": 3,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.4,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 37,
+    "branches_preferred": [
+      "MECH",
+      "CIVIL",
+      "ISE"
+    ]
+  },
+  {
+    "company_id": "C013",
+    "name": "CoreTech 5",
+    "day": 2,
+    "priority_tier": 2,
+    "panels": 3,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.5,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 56,
+    "branches_preferred": [
+      "ECE",
+      "CSE",
+      "ISE"
+    ]
+  },
+  {
+    "company_id": "C014",
+    "name": "CoreTech 6",
+    "day": 2,
+    "priority_tier": 2,
+    "panels": 5,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.2,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 36,
+    "branches_preferred": [
+      "CIVIL",
+      "ISE",
+      "ECE",
+      "EEE",
+      "MECH"
+    ]
+  },
+  {
+    "company_id": "C015",
+    "name": "CoreTech 7",
+    "day": 2,
+    "priority_tier": 2,
+    "panels": 5,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.7,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 50,
+    "branches_preferred": [
+      "ECE",
+      "ISE",
+      "CIVIL",
+      "CSE"
+    ]
+  },
+  {
+    "company_id": "C016",
+    "name": "CoreTech 8",
+    "day": 2,
+    "priority_tier": 2,
+    "panels": 4,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.6,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 43,
+    "branches_preferred": [
+      "MECH",
+      "ISE",
+      "ECE",
+      "CSE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C017",
+    "name": "CoreTech 9",
+    "day": 3,
+    "priority_tier": 2,
+    "panels": 2,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.6,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 57,
+    "branches_preferred": [
+      "ECE",
+      "CIVIL",
+      "MECH"
+    ]
+  },
+  {
+    "company_id": "C018",
+    "name": "CoreTech 10",
+    "day": 3,
+    "priority_tier": 2,
+    "panels": 2,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.3,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 49,
+    "branches_preferred": [
+      "EEE",
+      "ISE",
+      "CSE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C019",
+    "name": "CoreTech 11",
+    "day": 3,
+    "priority_tier": 2,
+    "panels": 2,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.5,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 47,
+    "branches_preferred": [
+      "CIVIL",
+      "ISE",
+      "CSE",
+      "ECE"
+    ]
+  },
+  {
+    "company_id": "C020",
+    "name": "CoreTech 12",
+    "day": 3,
+    "priority_tier": 2,
+    "panels": 5,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.1,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 30,
+    "branches_preferred": [
+      "CIVIL",
+      "ISE",
+      "ECE",
+      "EEE",
+      "CSE"
+    ]
+  },
+  {
+    "company_id": "C021",
+    "name": "CoreTech 13",
+    "day": 3,
+    "priority_tier": 2,
+    "panels": 4,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.7,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 46,
+    "branches_preferred": [
+      "ECE",
+      "CIVIL",
+      "ISE",
+      "CSE",
+      "MECH"
+    ]
+  },
+  {
+    "company_id": "C022",
+    "name": "CoreTech 14",
+    "day": 3,
+    "priority_tier": 2,
+    "panels": 4,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.4,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 33,
+    "branches_preferred": [
+      "ISE",
+      "ECE",
+      "CSE",
+      "MECH"
+    ]
+  },
+  {
+    "company_id": "C023",
+    "name": "CoreTech 15",
+    "day": 3,
+    "priority_tier": 2,
+    "panels": 2,
+    "interview_duration_min": 45,
+    "cgpa_cutoff": 7.1,
+    "slot_start": "09:00",
+    "slot_end": "17:00",
+    "shortlist_target": 45,
+    "branches_preferred": [
+      "EEE",
+      "ECE",
+      "CIVIL"
+    ]
+  },
+  {
+    "company_id": "C024",
+    "name": "ProductLab 1",
+    "day": 3,
+    "priority_tier": 3,
+    "panels": 3,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.8,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 17,
+    "branches_preferred": [
+      "ISE",
+      "ECE",
+      "CSE"
+    ]
+  },
+  {
+    "company_id": "C025",
+    "name": "ProductLab 2",
+    "day": 3,
+    "priority_tier": 3,
+    "panels": 2,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.6,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 24,
+    "branches_preferred": [
+      "ECE",
+      "ISE",
+      "CSE"
+    ]
+  },
+  {
+    "company_id": "C026",
+    "name": "ProductLab 3",
+    "day": 3,
+    "priority_tier": 3,
+    "panels": 2,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.2,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 22,
+    "branches_preferred": [
+      "ISE",
+      "CSE"
+    ]
+  },
+  {
+    "company_id": "C027",
+    "name": "ProductLab 4",
+    "day": 3,
+    "priority_tier": 3,
+    "panels": 2,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.0,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 13,
+    "branches_preferred": [
+      "CSE",
+      "ISE"
+    ]
+  },
+  {
+    "company_id": "C028",
+    "name": "ProductLab 5",
+    "day": 3,
+    "priority_tier": 3,
+    "panels": 3,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.1,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 19,
+    "branches_preferred": [
+      "ISE",
+      "ECE",
+      "CSE"
+    ]
+  },
+  {
+    "company_id": "C029",
+    "name": "ProductLab 6",
+    "day": 3,
+    "priority_tier": 3,
+    "panels": 2,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.6,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 30,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE"
+    ]
+  },
+  {
+    "company_id": "C030",
+    "name": "ProductLab 7",
+    "day": 4,
+    "priority_tier": 3,
+    "panels": 2,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.1,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 25,
+    "branches_preferred": [
+      "ECE",
+      "ISE",
+      "CSE"
+    ]
+  },
+  {
+    "company_id": "C031",
+    "name": "ProductLab 8",
+    "day": 4,
+    "priority_tier": 3,
+    "panels": 2,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.5,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 15,
+    "branches_preferred": [
+      "ECE",
+      "ISE"
+    ]
+  },
+  {
+    "company_id": "C032",
+    "name": "ProductLab 9",
+    "day": 4,
+    "priority_tier": 3,
+    "panels": 2,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.2,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 18,
+    "branches_preferred": [
+      "CSE",
+      "ECE",
+      "ISE"
+    ]
+  },
+  {
+    "company_id": "C033",
+    "name": "ProductLab 10",
+    "day": 4,
+    "priority_tier": 3,
+    "panels": 3,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.4,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 14,
+    "branches_preferred": [
+      "ISE",
+      "CSE",
+      "ECE"
+    ]
+  },
+  {
+    "company_id": "C034",
+    "name": "ProductLab 11",
+    "day": 4,
+    "priority_tier": 3,
+    "panels": 2,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.8,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 19,
+    "branches_preferred": [
+      "ECE",
+      "ISE"
+    ]
+  },
+  {
+    "company_id": "C035",
+    "name": "ProductLab 12",
+    "day": 4,
+    "priority_tier": 3,
+    "panels": 3,
+    "interview_duration_min": 60,
+    "cgpa_cutoff": 8.2,
+    "slot_start": "09:30",
+    "slot_end": "16:30",
+    "shortlist_target": 24,
+    "branches_preferred": [
+      "CSE",
+      "ECE"
+    ]
+  }
+]

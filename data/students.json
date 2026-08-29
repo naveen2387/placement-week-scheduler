@@ -1,0 +1,11511 @@
+[
+  {
+    "student_id": "S0001",
+    "name": "Candidate 1",
+    "cgpa": 6.01,
+    "branch": "MECH",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0002",
+    "name": "Candidate 2",
+    "cgpa": 7.03,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0003",
+    "name": "Candidate 3",
+    "cgpa": 6.23,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0004",
+    "name": "Candidate 4",
+    "cgpa": 8.92,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C009",
+      "C019",
+      "C020",
+      "C024",
+      "C025",
+      "C027",
+      "C028",
+      "C029"
+    ]
+  },
+  {
+    "student_id": "S0005",
+    "name": "Candidate 5",
+    "cgpa": 6.04,
+    "branch": "EEE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0006",
+    "name": "Candidate 6",
+    "cgpa": 9.89,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C007",
+      "C008",
+      "C018",
+      "C020",
+      "C024",
+      "C025",
+      "C026",
+      "C028",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0007",
+    "name": "Candidate 7",
+    "cgpa": 7.91,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C013",
+      "C015",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0008",
+    "name": "Candidate 8",
+    "cgpa": 6.5,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0009",
+    "name": "Candidate 9",
+    "cgpa": 7.4,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C007",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0010",
+    "name": "Candidate 10",
+    "cgpa": 7.3,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0011",
+    "name": "Candidate 11",
+    "cgpa": 9.18,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0012",
+    "name": "Candidate 12",
+    "cgpa": 9.42,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C012",
+      "C014",
+      "C022",
+      "C025",
+      "C026",
+      "C029",
+      "C030",
+      "C031",
+      "C032",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0013",
+    "name": "Candidate 13",
+    "cgpa": 7.64,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0014",
+    "name": "Candidate 14",
+    "cgpa": 7.85,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C010",
+      "C011",
+      "C012",
+      "C014",
+      "C017",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0015",
+    "name": "Candidate 15",
+    "cgpa": 6.95,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0016",
+    "name": "Candidate 16",
+    "cgpa": 7.81,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003"
+    ]
+  },
+  {
+    "student_id": "S0017",
+    "name": "Candidate 17",
+    "cgpa": 9.24,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C007",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0018",
+    "name": "Candidate 18",
+    "cgpa": 6.91,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0019",
+    "name": "Candidate 19",
+    "cgpa": 8.12,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C006",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0020",
+    "name": "Candidate 20",
+    "cgpa": 8.87,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005"
+    ]
+  },
+  {
+    "student_id": "S0021",
+    "name": "Candidate 21",
+    "cgpa": 9.54,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0022",
+    "name": "Candidate 22",
+    "cgpa": 9.24,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C009",
+      "C010",
+      "C011",
+      "C014",
+      "C016",
+      "C020",
+      "C027",
+      "C028",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0023",
+    "name": "Candidate 23",
+    "cgpa": 6.77,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0024",
+    "name": "Candidate 24",
+    "cgpa": 9.84,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C020",
+      "C025",
+      "C027",
+      "C030",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0025",
+    "name": "Candidate 25",
+    "cgpa": 8.38,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C016",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0026",
+    "name": "Candidate 26",
+    "cgpa": 6.94,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0027",
+    "name": "Candidate 27",
+    "cgpa": 7.85,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0028",
+    "name": "Candidate 28",
+    "cgpa": 6.75,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0029",
+    "name": "Candidate 29",
+    "cgpa": 6.89,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0030",
+    "name": "Candidate 30",
+    "cgpa": 8.94,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C013",
+      "C016",
+      "C018",
+      "C020",
+      "C022",
+      "C027",
+      "C030",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0031",
+    "name": "Candidate 31",
+    "cgpa": 8.42,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C006",
+      "C007",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0032",
+    "name": "Candidate 32",
+    "cgpa": 6.13,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0033",
+    "name": "Candidate 33",
+    "cgpa": 8.74,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C007",
+      "C008",
+      "C010",
+      "C012",
+      "C014",
+      "C016",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0034",
+    "name": "Candidate 34",
+    "cgpa": 9.21,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C012",
+      "C013",
+      "C018",
+      "C024",
+      "C026",
+      "C027",
+      "C029",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0035",
+    "name": "Candidate 35",
+    "cgpa": 6.41,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0036",
+    "name": "Candidate 36",
+    "cgpa": 9.17,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C008",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0037",
+    "name": "Candidate 37",
+    "cgpa": 8.43,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C014",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0038",
+    "name": "Candidate 38",
+    "cgpa": 9.87,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C011",
+      "C021",
+      "C024",
+      "C028",
+      "C029",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0039",
+    "name": "Candidate 39",
+    "cgpa": 8.1,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C007",
+      "C008",
+      "C011",
+      "C019",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0040",
+    "name": "Candidate 40",
+    "cgpa": 6.39,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0041",
+    "name": "Candidate 41",
+    "cgpa": 9.4,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C020",
+      "C022",
+      "C023",
+      "C024",
+      "C030",
+      "C031",
+      "C032",
+      "C033",
+      "C034",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0042",
+    "name": "Candidate 42",
+    "cgpa": 7.4,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C006",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0043",
+    "name": "Candidate 43",
+    "cgpa": 7.8,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C010",
+      "C014",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0044",
+    "name": "Candidate 44",
+    "cgpa": 6.09,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0045",
+    "name": "Candidate 45",
+    "cgpa": 7.54,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0046",
+    "name": "Candidate 46",
+    "cgpa": 8.57,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C008",
+      "C009",
+      "C014",
+      "C015",
+      "C022",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0047",
+    "name": "Candidate 47",
+    "cgpa": 6.55,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0048",
+    "name": "Candidate 48",
+    "cgpa": 9.14,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C015",
+      "C024",
+      "C025",
+      "C026",
+      "C028",
+      "C029",
+      "C031",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0049",
+    "name": "Candidate 49",
+    "cgpa": 8.11,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0050",
+    "name": "Candidate 50",
+    "cgpa": 6.39,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0051",
+    "name": "Candidate 51",
+    "cgpa": 8.51,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C009",
+      "C013",
+      "C015",
+      "C018",
+      "C020",
+      "C021",
+      "C026",
+      "C027",
+      "C030",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0052",
+    "name": "Candidate 52",
+    "cgpa": 6.98,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0053",
+    "name": "Candidate 53",
+    "cgpa": 6.49,
+    "branch": "MECH",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0054",
+    "name": "Candidate 54",
+    "cgpa": 8.0,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C007",
+      "C009",
+      "C016",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0055",
+    "name": "Candidate 55",
+    "cgpa": 8.43,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0056",
+    "name": "Candidate 56",
+    "cgpa": 6.84,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0057",
+    "name": "Candidate 57",
+    "cgpa": 9.72,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C012",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0058",
+    "name": "Candidate 58",
+    "cgpa": 8.25,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C022",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0059",
+    "name": "Candidate 59",
+    "cgpa": 6.56,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0060",
+    "name": "Candidate 60",
+    "cgpa": 8.91,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C009",
+      "C014",
+      "C015",
+      "C021",
+      "C023",
+      "C024",
+      "C030",
+      "C031",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0061",
+    "name": "Candidate 61",
+    "cgpa": 8.99,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C015",
+      "C016",
+      "C021",
+      "C025",
+      "C029",
+      "C030",
+      "C031",
+      "C032",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0062",
+    "name": "Candidate 62",
+    "cgpa": 9.4,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C014",
+      "C015",
+      "C016",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0063",
+    "name": "Candidate 63",
+    "cgpa": 8.94,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C008",
+      "C014",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0064",
+    "name": "Candidate 64",
+    "cgpa": 6.22,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0065",
+    "name": "Candidate 65",
+    "cgpa": 7.8,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C007",
+      "C008",
+      "C019",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0066",
+    "name": "Candidate 66",
+    "cgpa": 6.4,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0067",
+    "name": "Candidate 67",
+    "cgpa": 8.76,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C008",
+      "C012",
+      "C014",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0068",
+    "name": "Candidate 68",
+    "cgpa": 9.76,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C008",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0069",
+    "name": "Candidate 69",
+    "cgpa": 9.09,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C005",
+      "C007",
+      "C008",
+      "C013",
+      "C014",
+      "C017",
+      "C019",
+      "C020",
+      "C022",
+      "C028",
+      "C029",
+      "C031",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0070",
+    "name": "Candidate 70",
+    "cgpa": 9.16,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C009",
+      "C013",
+      "C017",
+      "C025",
+      "C028",
+      "C029",
+      "C032",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0071",
+    "name": "Candidate 71",
+    "cgpa": 8.77,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C014",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0072",
+    "name": "Candidate 72",
+    "cgpa": 6.21,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0073",
+    "name": "Candidate 73",
+    "cgpa": 7.51,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C007",
+      "C008",
+      "C013",
+      "C020",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0074",
+    "name": "Candidate 74",
+    "cgpa": 7.0,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0075",
+    "name": "Candidate 75",
+    "cgpa": 9.1,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C008",
+      "C010",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0076",
+    "name": "Candidate 76",
+    "cgpa": 9.72,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C008",
+      "C014",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0077",
+    "name": "Candidate 77",
+    "cgpa": 8.45,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0078",
+    "name": "Candidate 78",
+    "cgpa": 9.03,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C006",
+      "C007",
+      "C012",
+      "C016",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0079",
+    "name": "Candidate 79",
+    "cgpa": 7.07,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0080",
+    "name": "Candidate 80",
+    "cgpa": 9.11,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C015",
+      "C020",
+      "C024",
+      "C026",
+      "C030",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0081",
+    "name": "Candidate 81",
+    "cgpa": 9.04,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C009",
+      "C011",
+      "C012",
+      "C014",
+      "C015",
+      "C019",
+      "C022",
+      "C027",
+      "C028",
+      "C029",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0082",
+    "name": "Candidate 82",
+    "cgpa": 9.85,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C012",
+      "C014",
+      "C015",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0083",
+    "name": "Candidate 83",
+    "cgpa": 6.34,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0084",
+    "name": "Candidate 84",
+    "cgpa": 7.87,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C008",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0085",
+    "name": "Candidate 85",
+    "cgpa": 6.22,
+    "branch": "CSE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0086",
+    "name": "Candidate 86",
+    "cgpa": 7.19,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C007",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0087",
+    "name": "Candidate 87",
+    "cgpa": 7.18,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C008",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0088",
+    "name": "Candidate 88",
+    "cgpa": 9.37,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C006",
+      "C008",
+      "C011",
+      "C019",
+      "C020",
+      "C021",
+      "C025",
+      "C027",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0089",
+    "name": "Candidate 89",
+    "cgpa": 8.19,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C014",
+      "C015",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0090",
+    "name": "Candidate 90",
+    "cgpa": 6.19,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0091",
+    "name": "Candidate 91",
+    "cgpa": 9.44,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C011",
+      "C015",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0092",
+    "name": "Candidate 92",
+    "cgpa": 6.38,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0093",
+    "name": "Candidate 93",
+    "cgpa": 9.66,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C014",
+      "C016",
+      "C020",
+      "C021",
+      "C025",
+      "C029"
+    ]
+  },
+  {
+    "student_id": "S0094",
+    "name": "Candidate 94",
+    "cgpa": 6.1,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0095",
+    "name": "Candidate 95",
+    "cgpa": 8.56,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004",
+      "C008",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0096",
+    "name": "Candidate 96",
+    "cgpa": 6.07,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0097",
+    "name": "Candidate 97",
+    "cgpa": 7.63,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0098",
+    "name": "Candidate 98",
+    "cgpa": 6.68,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0099",
+    "name": "Candidate 99",
+    "cgpa": 8.38,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C017",
+      "C023",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0100",
+    "name": "Candidate 100",
+    "cgpa": 6.31,
+    "branch": "MECH",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0101",
+    "name": "Candidate 101",
+    "cgpa": 6.83,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0102",
+    "name": "Candidate 102",
+    "cgpa": 6.88,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0103",
+    "name": "Candidate 103",
+    "cgpa": 7.59,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0104",
+    "name": "Candidate 104",
+    "cgpa": 9.56,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C007",
+      "C013",
+      "C014",
+      "C015",
+      "C019",
+      "C024",
+      "C028",
+      "C030",
+      "C034",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0105",
+    "name": "Candidate 105",
+    "cgpa": 7.15,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C006",
+      "C007",
+      "C011",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0106",
+    "name": "Candidate 106",
+    "cgpa": 6.97,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0107",
+    "name": "Candidate 107",
+    "cgpa": 6.92,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0108",
+    "name": "Candidate 108",
+    "cgpa": 9.57,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C007",
+      "C022",
+      "C026",
+      "C028",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0109",
+    "name": "Candidate 109",
+    "cgpa": 7.74,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C015",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0110",
+    "name": "Candidate 110",
+    "cgpa": 6.12,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0111",
+    "name": "Candidate 111",
+    "cgpa": 6.53,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0112",
+    "name": "Candidate 112",
+    "cgpa": 7.49,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0113",
+    "name": "Candidate 113",
+    "cgpa": 6.01,
+    "branch": "CSE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0114",
+    "name": "Candidate 114",
+    "cgpa": 9.82,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C012",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0115",
+    "name": "Candidate 115",
+    "cgpa": 6.8,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0116",
+    "name": "Candidate 116",
+    "cgpa": 8.94,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C009",
+      "C018",
+      "C022",
+      "C026",
+      "C027",
+      "C029",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0117",
+    "name": "Candidate 117",
+    "cgpa": 6.72,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0118",
+    "name": "Candidate 118",
+    "cgpa": 9.77,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0119",
+    "name": "Candidate 119",
+    "cgpa": 6.15,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0120",
+    "name": "Candidate 120",
+    "cgpa": 8.97,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C007",
+      "C008",
+      "C018",
+      "C019",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0121",
+    "name": "Candidate 121",
+    "cgpa": 7.2,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0122",
+    "name": "Candidate 122",
+    "cgpa": 6.57,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0123",
+    "name": "Candidate 123",
+    "cgpa": 6.77,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0124",
+    "name": "Candidate 124",
+    "cgpa": 9.77,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C015",
+      "C017",
+      "C018",
+      "C019",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0125",
+    "name": "Candidate 125",
+    "cgpa": 6.85,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0126",
+    "name": "Candidate 126",
+    "cgpa": 6.05,
+    "branch": "EEE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0127",
+    "name": "Candidate 127",
+    "cgpa": 8.82,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C007",
+      "C008",
+      "C014",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0128",
+    "name": "Candidate 128",
+    "cgpa": 7.04,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0129",
+    "name": "Candidate 129",
+    "cgpa": 9.87,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C015",
+      "C017",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0130",
+    "name": "Candidate 130",
+    "cgpa": 6.29,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0131",
+    "name": "Candidate 131",
+    "cgpa": 8.2,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C009",
+      "C026",
+      "C030",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0132",
+    "name": "Candidate 132",
+    "cgpa": 8.36,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0133",
+    "name": "Candidate 133",
+    "cgpa": 6.33,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0134",
+    "name": "Candidate 134",
+    "cgpa": 6.29,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0135",
+    "name": "Candidate 135",
+    "cgpa": 8.78,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C010",
+      "C015",
+      "C016",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0136",
+    "name": "Candidate 136",
+    "cgpa": 9.04,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C016",
+      "C017",
+      "C018",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0137",
+    "name": "Candidate 137",
+    "cgpa": 7.19,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005"
+    ]
+  },
+  {
+    "student_id": "S0138",
+    "name": "Candidate 138",
+    "cgpa": 6.53,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0139",
+    "name": "Candidate 139",
+    "cgpa": 7.55,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C009"
+    ]
+  },
+  {
+    "student_id": "S0140",
+    "name": "Candidate 140",
+    "cgpa": 7.71,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C006",
+      "C007",
+      "C008",
+      "C009",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0141",
+    "name": "Candidate 141",
+    "cgpa": 9.17,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0142",
+    "name": "Candidate 142",
+    "cgpa": 7.68,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C007",
+      "C008",
+      "C013",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0143",
+    "name": "Candidate 143",
+    "cgpa": 9.24,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C010",
+      "C011",
+      "C014",
+      "C018",
+      "C020",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0144",
+    "name": "Candidate 144",
+    "cgpa": 8.18,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0145",
+    "name": "Candidate 145",
+    "cgpa": 6.4,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0146",
+    "name": "Candidate 146",
+    "cgpa": 9.36,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0147",
+    "name": "Candidate 147",
+    "cgpa": 8.62,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C009",
+      "C016",
+      "C018",
+      "C020",
+      "C022",
+      "C025",
+      "C031"
+    ]
+  },
+  {
+    "student_id": "S0148",
+    "name": "Candidate 148",
+    "cgpa": 6.32,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0149",
+    "name": "Candidate 149",
+    "cgpa": 6.13,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0150",
+    "name": "Candidate 150",
+    "cgpa": 6.66,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0151",
+    "name": "Candidate 151",
+    "cgpa": 8.12,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C009",
+      "C011",
+      "C012",
+      "C014",
+      "C016",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0152",
+    "name": "Candidate 152",
+    "cgpa": 9.06,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C007",
+      "C016",
+      "C020",
+      "C021",
+      "C024",
+      "C025",
+      "C028",
+      "C029",
+      "C031",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0153",
+    "name": "Candidate 153",
+    "cgpa": 6.29,
+    "branch": "CSE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0154",
+    "name": "Candidate 154",
+    "cgpa": 8.92,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C014",
+      "C016",
+      "C018",
+      "C019",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0155",
+    "name": "Candidate 155",
+    "cgpa": 8.21,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C007",
+      "C010"
+    ]
+  },
+  {
+    "student_id": "S0156",
+    "name": "Candidate 156",
+    "cgpa": 7.18,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0157",
+    "name": "Candidate 157",
+    "cgpa": 6.36,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0158",
+    "name": "Candidate 158",
+    "cgpa": 6.52,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0159",
+    "name": "Candidate 159",
+    "cgpa": 6.47,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0160",
+    "name": "Candidate 160",
+    "cgpa": 9.14,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C006",
+      "C008",
+      "C011",
+      "C019",
+      "C024",
+      "C025",
+      "C028",
+      "C030",
+      "C032",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0161",
+    "name": "Candidate 161",
+    "cgpa": 8.16,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C007",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0162",
+    "name": "Candidate 162",
+    "cgpa": 9.1,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C009",
+      "C021",
+      "C022",
+      "C023",
+      "C024",
+      "C025",
+      "C032",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0163",
+    "name": "Candidate 163",
+    "cgpa": 8.4,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C006",
+      "C011",
+      "C014",
+      "C015",
+      "C018",
+      "C020",
+      "C027",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0164",
+    "name": "Candidate 164",
+    "cgpa": 8.02,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C008",
+      "C012",
+      "C018",
+      "C020",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0165",
+    "name": "Candidate 165",
+    "cgpa": 9.49,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C018",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0166",
+    "name": "Candidate 166",
+    "cgpa": 7.45,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0167",
+    "name": "Candidate 167",
+    "cgpa": 7.44,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C008",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0168",
+    "name": "Candidate 168",
+    "cgpa": 7.35,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C007",
+      "C008",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0169",
+    "name": "Candidate 169",
+    "cgpa": 6.36,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0170",
+    "name": "Candidate 170",
+    "cgpa": 8.73,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C008",
+      "C010",
+      "C011",
+      "C016",
+      "C019",
+      "C021",
+      "C025",
+      "C026",
+      "C027",
+      "C028",
+      "C029",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0171",
+    "name": "Candidate 171",
+    "cgpa": 9.32,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C007",
+      "C008",
+      "C009",
+      "C016",
+      "C019",
+      "C024",
+      "C027",
+      "C028",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0172",
+    "name": "Candidate 172",
+    "cgpa": 8.46,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C010",
+      "C014",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0173",
+    "name": "Candidate 173",
+    "cgpa": 7.38,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C007",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0174",
+    "name": "Candidate 174",
+    "cgpa": 7.64,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C008",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0175",
+    "name": "Candidate 175",
+    "cgpa": 9.04,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C024",
+      "C025",
+      "C026",
+      "C028",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0176",
+    "name": "Candidate 176",
+    "cgpa": 9.7,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C014",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0177",
+    "name": "Candidate 177",
+    "cgpa": 6.58,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0178",
+    "name": "Candidate 178",
+    "cgpa": 9.75,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C008",
+      "C011",
+      "C022",
+      "C024",
+      "C025",
+      "C031",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0179",
+    "name": "Candidate 179",
+    "cgpa": 8.49,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C008",
+      "C016",
+      "C018",
+      "C019",
+      "C020",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0180",
+    "name": "Candidate 180",
+    "cgpa": 6.4,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0181",
+    "name": "Candidate 181",
+    "cgpa": 7.76,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C011",
+      "C018",
+      "C020",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0182",
+    "name": "Candidate 182",
+    "cgpa": 6.39,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0183",
+    "name": "Candidate 183",
+    "cgpa": 8.16,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C011",
+      "C016",
+      "C017",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0184",
+    "name": "Candidate 184",
+    "cgpa": 7.84,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C014",
+      "C016",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0185",
+    "name": "Candidate 185",
+    "cgpa": 7.51,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0186",
+    "name": "Candidate 186",
+    "cgpa": 8.64,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C014",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0187",
+    "name": "Candidate 187",
+    "cgpa": 6.58,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0188",
+    "name": "Candidate 188",
+    "cgpa": 7.51,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C012",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0189",
+    "name": "Candidate 189",
+    "cgpa": 8.27,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C013",
+      "C015",
+      "C016",
+      "C020",
+      "C022",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0190",
+    "name": "Candidate 190",
+    "cgpa": 7.18,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0191",
+    "name": "Candidate 191",
+    "cgpa": 8.36,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C008",
+      "C009",
+      "C011",
+      "C015",
+      "C019",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0192",
+    "name": "Candidate 192",
+    "cgpa": 7.97,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C010",
+      "C012",
+      "C015",
+      "C016",
+      "C017",
+      "C020",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0193",
+    "name": "Candidate 193",
+    "cgpa": 6.81,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C005"
+    ]
+  },
+  {
+    "student_id": "S0194",
+    "name": "Candidate 194",
+    "cgpa": 6.03,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0195",
+    "name": "Candidate 195",
+    "cgpa": 8.37,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C012",
+      "C019",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0196",
+    "name": "Candidate 196",
+    "cgpa": 8.54,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C015",
+      "C019",
+      "C022",
+      "C028"
+    ]
+  },
+  {
+    "student_id": "S0197",
+    "name": "Candidate 197",
+    "cgpa": 9.3,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C011",
+      "C012",
+      "C016",
+      "C018",
+      "C019",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0198",
+    "name": "Candidate 198",
+    "cgpa": 9.38,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0199",
+    "name": "Candidate 199",
+    "cgpa": 9.85,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C012",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0200",
+    "name": "Candidate 200",
+    "cgpa": 6.5,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0201",
+    "name": "Candidate 201",
+    "cgpa": 6.15,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0202",
+    "name": "Candidate 202",
+    "cgpa": 9.71,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C009",
+      "C011",
+      "C012",
+      "C013",
+      "C021",
+      "C026",
+      "C029",
+      "C030",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0203",
+    "name": "Candidate 203",
+    "cgpa": 6.48,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0204",
+    "name": "Candidate 204",
+    "cgpa": 8.09,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C009",
+      "C013",
+      "C016",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0205",
+    "name": "Candidate 205",
+    "cgpa": 9.5,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C014",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0206",
+    "name": "Candidate 206",
+    "cgpa": 7.94,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C014",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0207",
+    "name": "Candidate 207",
+    "cgpa": 9.41,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C010",
+      "C013",
+      "C016",
+      "C018",
+      "C025",
+      "C027",
+      "C028",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0208",
+    "name": "Candidate 208",
+    "cgpa": 8.22,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C008",
+      "C012",
+      "C016",
+      "C017",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0209",
+    "name": "Candidate 209",
+    "cgpa": 8.64,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C005",
+      "C006",
+      "C008",
+      "C011",
+      "C012",
+      "C019",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0210",
+    "name": "Candidate 210",
+    "cgpa": 9.32,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C009",
+      "C019",
+      "C022",
+      "C025",
+      "C028",
+      "C031",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0211",
+    "name": "Candidate 211",
+    "cgpa": 7.42,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C003",
+      "C007",
+      "C008",
+      "C011",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0212",
+    "name": "Candidate 212",
+    "cgpa": 8.47,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C008",
+      "C009",
+      "C010",
+      "C011",
+      "C013",
+      "C015",
+      "C016",
+      "C019",
+      "C022",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0213",
+    "name": "Candidate 213",
+    "cgpa": 8.87,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0214",
+    "name": "Candidate 214",
+    "cgpa": 7.97,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C010",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0215",
+    "name": "Candidate 215",
+    "cgpa": 8.87,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0216",
+    "name": "Candidate 216",
+    "cgpa": 6.45,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0217",
+    "name": "Candidate 217",
+    "cgpa": 8.63,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C018",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0218",
+    "name": "Candidate 218",
+    "cgpa": 9.27,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C010",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0219",
+    "name": "Candidate 219",
+    "cgpa": 9.77,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C019",
+      "C020",
+      "C022",
+      "C024",
+      "C026",
+      "C027",
+      "C029",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0220",
+    "name": "Candidate 220",
+    "cgpa": 6.6,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0221",
+    "name": "Candidate 221",
+    "cgpa": 9.08,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C018",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0222",
+    "name": "Candidate 222",
+    "cgpa": 7.29,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0223",
+    "name": "Candidate 223",
+    "cgpa": 9.58,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C017",
+      "C020",
+      "C023",
+      "C028",
+      "C029",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0224",
+    "name": "Candidate 224",
+    "cgpa": 8.74,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C015",
+      "C016",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0225",
+    "name": "Candidate 225",
+    "cgpa": 8.5,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0226",
+    "name": "Candidate 226",
+    "cgpa": 9.21,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C021",
+      "C022",
+      "C027",
+      "C030",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0227",
+    "name": "Candidate 227",
+    "cgpa": 6.63,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0228",
+    "name": "Candidate 228",
+    "cgpa": 8.93,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C014",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0229",
+    "name": "Candidate 229",
+    "cgpa": 9.51,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C009",
+      "C010",
+      "C014",
+      "C018",
+      "C024",
+      "C026",
+      "C027",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0230",
+    "name": "Candidate 230",
+    "cgpa": 9.31,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C007",
+      "C014",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0231",
+    "name": "Candidate 231",
+    "cgpa": 9.31,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C008",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0232",
+    "name": "Candidate 232",
+    "cgpa": 6.9,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0233",
+    "name": "Candidate 233",
+    "cgpa": 9.82,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C008",
+      "C012",
+      "C013",
+      "C015",
+      "C019",
+      "C022",
+      "C025",
+      "C026",
+      "C028",
+      "C029",
+      "C030",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0234",
+    "name": "Candidate 234",
+    "cgpa": 7.29,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C011"
+    ]
+  },
+  {
+    "student_id": "S0235",
+    "name": "Candidate 235",
+    "cgpa": 6.15,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0236",
+    "name": "Candidate 236",
+    "cgpa": 6.65,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0237",
+    "name": "Candidate 237",
+    "cgpa": 9.2,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C015",
+      "C020",
+      "C022",
+      "C024",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0238",
+    "name": "Candidate 238",
+    "cgpa": 8.07,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0239",
+    "name": "Candidate 239",
+    "cgpa": 8.25,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C007",
+      "C008",
+      "C016",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0240",
+    "name": "Candidate 240",
+    "cgpa": 7.23,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005"
+    ]
+  },
+  {
+    "student_id": "S0241",
+    "name": "Candidate 241",
+    "cgpa": 8.17,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C016",
+      "C017",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0242",
+    "name": "Candidate 242",
+    "cgpa": 6.02,
+    "branch": "CSE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0243",
+    "name": "Candidate 243",
+    "cgpa": 9.21,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0244",
+    "name": "Candidate 244",
+    "cgpa": 7.71,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C016",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0245",
+    "name": "Candidate 245",
+    "cgpa": 8.74,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C007",
+      "C013",
+      "C015",
+      "C020",
+      "C021",
+      "C025",
+      "C028",
+      "C029",
+      "C030",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0246",
+    "name": "Candidate 246",
+    "cgpa": 9.02,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C010",
+      "C011",
+      "C015",
+      "C017",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0247",
+    "name": "Candidate 247",
+    "cgpa": 7.86,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C006",
+      "C008",
+      "C009",
+      "C010",
+      "C011",
+      "C016",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0248",
+    "name": "Candidate 248",
+    "cgpa": 9.74,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C007",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0249",
+    "name": "Candidate 249",
+    "cgpa": 6.13,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0250",
+    "name": "Candidate 250",
+    "cgpa": 8.68,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C014",
+      "C015",
+      "C016",
+      "C019",
+      "C020",
+      "C025",
+      "C028"
+    ]
+  },
+  {
+    "student_id": "S0251",
+    "name": "Candidate 251",
+    "cgpa": 9.14,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0252",
+    "name": "Candidate 252",
+    "cgpa": 9.06,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C009",
+      "C011",
+      "C015",
+      "C026",
+      "C027",
+      "C030",
+      "C031"
+    ]
+  },
+  {
+    "student_id": "S0253",
+    "name": "Candidate 253",
+    "cgpa": 9.39,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C011",
+      "C012",
+      "C015",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0254",
+    "name": "Candidate 254",
+    "cgpa": 6.09,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0255",
+    "name": "Candidate 255",
+    "cgpa": 6.92,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0256",
+    "name": "Candidate 256",
+    "cgpa": 6.1,
+    "branch": "MECH",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0257",
+    "name": "Candidate 257",
+    "cgpa": 9.88,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C006",
+      "C007",
+      "C009",
+      "C013",
+      "C018",
+      "C022",
+      "C024",
+      "C027"
+    ]
+  },
+  {
+    "student_id": "S0258",
+    "name": "Candidate 258",
+    "cgpa": 7.21,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0259",
+    "name": "Candidate 259",
+    "cgpa": 8.09,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C015",
+      "C019",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0260",
+    "name": "Candidate 260",
+    "cgpa": 9.55,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C007",
+      "C008",
+      "C012",
+      "C015",
+      "C016",
+      "C017",
+      "C019",
+      "C020",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0261",
+    "name": "Candidate 261",
+    "cgpa": 8.84,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C009",
+      "C013",
+      "C015",
+      "C016",
+      "C020",
+      "C022",
+      "C024",
+      "C029",
+      "C031",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0262",
+    "name": "Candidate 262",
+    "cgpa": 8.6,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C009",
+      "C014",
+      "C017",
+      "C019",
+      "C021",
+      "C022",
+      "C023",
+      "C025",
+      "C029",
+      "C030",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0263",
+    "name": "Candidate 263",
+    "cgpa": 6.35,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0264",
+    "name": "Candidate 264",
+    "cgpa": 7.32,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0265",
+    "name": "Candidate 265",
+    "cgpa": 7.47,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0266",
+    "name": "Candidate 266",
+    "cgpa": 6.27,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0267",
+    "name": "Candidate 267",
+    "cgpa": 9.2,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0268",
+    "name": "Candidate 268",
+    "cgpa": 7.51,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C014",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0269",
+    "name": "Candidate 269",
+    "cgpa": 6.42,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0270",
+    "name": "Candidate 270",
+    "cgpa": 8.05,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0271",
+    "name": "Candidate 271",
+    "cgpa": 9.25,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C016",
+      "C024",
+      "C025",
+      "C026",
+      "C027",
+      "C028",
+      "C030",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0272",
+    "name": "Candidate 272",
+    "cgpa": 7.27,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0273",
+    "name": "Candidate 273",
+    "cgpa": 9.74,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C016",
+      "C021",
+      "C022",
+      "C024",
+      "C025",
+      "C026",
+      "C028",
+      "C030",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0274",
+    "name": "Candidate 274",
+    "cgpa": 8.82,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C007",
+      "C012",
+      "C014",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0275",
+    "name": "Candidate 275",
+    "cgpa": 9.38,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C006",
+      "C007",
+      "C008",
+      "C013",
+      "C015",
+      "C022",
+      "C025",
+      "C028",
+      "C032",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0276",
+    "name": "Candidate 276",
+    "cgpa": 8.97,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C007",
+      "C008",
+      "C012",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0277",
+    "name": "Candidate 277",
+    "cgpa": 7.25,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0278",
+    "name": "Candidate 278",
+    "cgpa": 6.61,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0279",
+    "name": "Candidate 279",
+    "cgpa": 9.2,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C022",
+      "C024",
+      "C025",
+      "C027",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0280",
+    "name": "Candidate 280",
+    "cgpa": 7.4,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0281",
+    "name": "Candidate 281",
+    "cgpa": 7.79,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0282",
+    "name": "Candidate 282",
+    "cgpa": 6.59,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0283",
+    "name": "Candidate 283",
+    "cgpa": 8.39,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C014",
+      "C015"
+    ]
+  },
+  {
+    "student_id": "S0284",
+    "name": "Candidate 284",
+    "cgpa": 8.2,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C020",
+      "C022",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0285",
+    "name": "Candidate 285",
+    "cgpa": 6.9,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005"
+    ]
+  },
+  {
+    "student_id": "S0286",
+    "name": "Candidate 286",
+    "cgpa": 6.72,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0287",
+    "name": "Candidate 287",
+    "cgpa": 7.61,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0288",
+    "name": "Candidate 288",
+    "cgpa": 8.23,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0289",
+    "name": "Candidate 289",
+    "cgpa": 8.01,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C016",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0290",
+    "name": "Candidate 290",
+    "cgpa": 7.26,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0291",
+    "name": "Candidate 291",
+    "cgpa": 6.48,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0292",
+    "name": "Candidate 292",
+    "cgpa": 8.83,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C014",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0293",
+    "name": "Candidate 293",
+    "cgpa": 7.2,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0294",
+    "name": "Candidate 294",
+    "cgpa": 9.44,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C014",
+      "C015",
+      "C016",
+      "C017",
+      "C019",
+      "C020",
+      "C023",
+      "C024",
+      "C025",
+      "C029",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0295",
+    "name": "Candidate 295",
+    "cgpa": 8.92,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C009",
+      "C010",
+      "C012",
+      "C018",
+      "C027",
+      "C029",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0296",
+    "name": "Candidate 296",
+    "cgpa": 8.03,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C012",
+      "C016",
+      "C017",
+      "C019",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0297",
+    "name": "Candidate 297",
+    "cgpa": 6.26,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0298",
+    "name": "Candidate 298",
+    "cgpa": 7.26,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0299",
+    "name": "Candidate 299",
+    "cgpa": 7.85,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C006",
+      "C008",
+      "C013",
+      "C016",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0300",
+    "name": "Candidate 300",
+    "cgpa": 7.38,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0301",
+    "name": "Candidate 301",
+    "cgpa": 7.23,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0302",
+    "name": "Candidate 302",
+    "cgpa": 6.79,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0303",
+    "name": "Candidate 303",
+    "cgpa": 8.04,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C006",
+      "C008",
+      "C011",
+      "C015",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0304",
+    "name": "Candidate 304",
+    "cgpa": 9.48,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C014",
+      "C019",
+      "C020",
+      "C024",
+      "C025",
+      "C027",
+      "C028",
+      "C029",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0305",
+    "name": "Candidate 305",
+    "cgpa": 7.74,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C008",
+      "C009"
+    ]
+  },
+  {
+    "student_id": "S0306",
+    "name": "Candidate 306",
+    "cgpa": 7.53,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0307",
+    "name": "Candidate 307",
+    "cgpa": 6.42,
+    "branch": "EEE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0308",
+    "name": "Candidate 308",
+    "cgpa": 7.61,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0309",
+    "name": "Candidate 309",
+    "cgpa": 8.61,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C008",
+      "C011",
+      "C012",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0310",
+    "name": "Candidate 310",
+    "cgpa": 8.48,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C009",
+      "C030",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0311",
+    "name": "Candidate 311",
+    "cgpa": 8.18,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C008",
+      "C010",
+      "C011",
+      "C012",
+      "C018",
+      "C020",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0312",
+    "name": "Candidate 312",
+    "cgpa": 9.8,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C016",
+      "C021",
+      "C025",
+      "C031",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0313",
+    "name": "Candidate 313",
+    "cgpa": 9.84,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C008",
+      "C011",
+      "C012",
+      "C013",
+      "C024",
+      "C025",
+      "C030",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0314",
+    "name": "Candidate 314",
+    "cgpa": 9.15,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0315",
+    "name": "Candidate 315",
+    "cgpa": 8.88,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C008",
+      "C010",
+      "C011",
+      "C014",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0316",
+    "name": "Candidate 316",
+    "cgpa": 7.35,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0317",
+    "name": "Candidate 317",
+    "cgpa": 7.7,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C006",
+      "C015"
+    ]
+  },
+  {
+    "student_id": "S0318",
+    "name": "Candidate 318",
+    "cgpa": 6.76,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0319",
+    "name": "Candidate 319",
+    "cgpa": 8.05,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C015",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0320",
+    "name": "Candidate 320",
+    "cgpa": 8.71,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C010",
+      "C012",
+      "C013",
+      "C016",
+      "C019",
+      "C020",
+      "C022",
+      "C025",
+      "C027",
+      "C029",
+      "C031",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0321",
+    "name": "Candidate 321",
+    "cgpa": 6.14,
+    "branch": "CSE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0322",
+    "name": "Candidate 322",
+    "cgpa": 6.98,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0323",
+    "name": "Candidate 323",
+    "cgpa": 7.53,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C008",
+      "C009"
+    ]
+  },
+  {
+    "student_id": "S0324",
+    "name": "Candidate 324",
+    "cgpa": 8.66,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C010",
+      "C012",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0325",
+    "name": "Candidate 325",
+    "cgpa": 6.42,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0326",
+    "name": "Candidate 326",
+    "cgpa": 6.55,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0327",
+    "name": "Candidate 327",
+    "cgpa": 9.09,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C010",
+      "C011",
+      "C018",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0328",
+    "name": "Candidate 328",
+    "cgpa": 8.55,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C010",
+      "C016",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0329",
+    "name": "Candidate 329",
+    "cgpa": 8.4,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C006",
+      "C009",
+      "C018",
+      "C019",
+      "C020",
+      "C030",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0330",
+    "name": "Candidate 330",
+    "cgpa": 9.03,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C007",
+      "C013",
+      "C015",
+      "C016",
+      "C019",
+      "C020",
+      "C026",
+      "C028",
+      "C029",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0331",
+    "name": "Candidate 331",
+    "cgpa": 8.41,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0332",
+    "name": "Candidate 332",
+    "cgpa": 6.21,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0333",
+    "name": "Candidate 333",
+    "cgpa": 7.7,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0334",
+    "name": "Candidate 334",
+    "cgpa": 6.78,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0335",
+    "name": "Candidate 335",
+    "cgpa": 7.46,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0336",
+    "name": "Candidate 336",
+    "cgpa": 7.34,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C005",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0337",
+    "name": "Candidate 337",
+    "cgpa": 9.26,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C012",
+      "C021",
+      "C024",
+      "C027",
+      "C028",
+      "C029",
+      "C030",
+      "C032",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0338",
+    "name": "Candidate 338",
+    "cgpa": 7.79,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C006",
+      "C008",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0339",
+    "name": "Candidate 339",
+    "cgpa": 9.48,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C007",
+      "C010",
+      "C015",
+      "C019",
+      "C026",
+      "C027"
+    ]
+  },
+  {
+    "student_id": "S0340",
+    "name": "Candidate 340",
+    "cgpa": 8.97,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C009",
+      "C013",
+      "C020",
+      "C024",
+      "C026",
+      "C028",
+      "C029"
+    ]
+  },
+  {
+    "student_id": "S0341",
+    "name": "Candidate 341",
+    "cgpa": 7.14,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0342",
+    "name": "Candidate 342",
+    "cgpa": 7.61,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0343",
+    "name": "Candidate 343",
+    "cgpa": 8.41,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C007",
+      "C008",
+      "C009",
+      "C013",
+      "C014",
+      "C015",
+      "C016",
+      "C019",
+      "C020",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0344",
+    "name": "Candidate 344",
+    "cgpa": 6.57,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0345",
+    "name": "Candidate 345",
+    "cgpa": 7.98,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C007",
+      "C016",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0346",
+    "name": "Candidate 346",
+    "cgpa": 6.21,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0347",
+    "name": "Candidate 347",
+    "cgpa": 8.05,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C007",
+      "C008",
+      "C011",
+      "C018",
+      "C019",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0348",
+    "name": "Candidate 348",
+    "cgpa": 9.46,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C008",
+      "C011",
+      "C012",
+      "C017",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0349",
+    "name": "Candidate 349",
+    "cgpa": 7.62,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0350",
+    "name": "Candidate 350",
+    "cgpa": 6.88,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0351",
+    "name": "Candidate 351",
+    "cgpa": 9.54,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C015",
+      "C019",
+      "C020",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0352",
+    "name": "Candidate 352",
+    "cgpa": 6.53,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0353",
+    "name": "Candidate 353",
+    "cgpa": 6.19,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0354",
+    "name": "Candidate 354",
+    "cgpa": 9.65,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C006",
+      "C007",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0355",
+    "name": "Candidate 355",
+    "cgpa": 8.08,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C009",
+      "C010",
+      "C011",
+      "C020",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0356",
+    "name": "Candidate 356",
+    "cgpa": 9.6,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C010",
+      "C014",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0357",
+    "name": "Candidate 357",
+    "cgpa": 6.82,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0358",
+    "name": "Candidate 358",
+    "cgpa": 8.57,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C014",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0359",
+    "name": "Candidate 359",
+    "cgpa": 6.35,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0360",
+    "name": "Candidate 360",
+    "cgpa": 7.36,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C008",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0361",
+    "name": "Candidate 361",
+    "cgpa": 8.94,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C011",
+      "C016",
+      "C018",
+      "C019",
+      "C021",
+      "C022",
+      "C024",
+      "C028",
+      "C029",
+      "C030",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0362",
+    "name": "Candidate 362",
+    "cgpa": 9.81,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C012"
+    ]
+  },
+  {
+    "student_id": "S0363",
+    "name": "Candidate 363",
+    "cgpa": 6.46,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0364",
+    "name": "Candidate 364",
+    "cgpa": 9.81,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C025",
+      "C027",
+      "C029",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0365",
+    "name": "Candidate 365",
+    "cgpa": 7.94,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C013",
+      "C018",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0366",
+    "name": "Candidate 366",
+    "cgpa": 6.12,
+    "branch": "MECH",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0367",
+    "name": "Candidate 367",
+    "cgpa": 6.46,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0368",
+    "name": "Candidate 368",
+    "cgpa": 8.17,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C013",
+      "C014",
+      "C015",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0369",
+    "name": "Candidate 369",
+    "cgpa": 9.16,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0370",
+    "name": "Candidate 370",
+    "cgpa": 6.26,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0371",
+    "name": "Candidate 371",
+    "cgpa": 6.66,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0372",
+    "name": "Candidate 372",
+    "cgpa": 8.71,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0373",
+    "name": "Candidate 373",
+    "cgpa": 7.17,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0374",
+    "name": "Candidate 374",
+    "cgpa": 8.24,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C006",
+      "C008",
+      "C013",
+      "C014",
+      "C017",
+      "C020",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0375",
+    "name": "Candidate 375",
+    "cgpa": 8.01,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C007",
+      "C019",
+      "C020",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0376",
+    "name": "Candidate 376",
+    "cgpa": 7.24,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C011",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0377",
+    "name": "Candidate 377",
+    "cgpa": 9.11,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C015",
+      "C018",
+      "C024",
+      "C026",
+      "C029",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0378",
+    "name": "Candidate 378",
+    "cgpa": 9.7,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0379",
+    "name": "Candidate 379",
+    "cgpa": 6.68,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0380",
+    "name": "Candidate 380",
+    "cgpa": 7.23,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0381",
+    "name": "Candidate 381",
+    "cgpa": 9.53,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C006",
+      "C008",
+      "C015",
+      "C024",
+      "C025",
+      "C027",
+      "C028"
+    ]
+  },
+  {
+    "student_id": "S0382",
+    "name": "Candidate 382",
+    "cgpa": 7.58,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C007",
+      "C008",
+      "C011",
+      "C013",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0383",
+    "name": "Candidate 383",
+    "cgpa": 8.14,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C007",
+      "C008",
+      "C010",
+      "C011",
+      "C012",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0384",
+    "name": "Candidate 384",
+    "cgpa": 9.22,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C007",
+      "C014",
+      "C016",
+      "C020",
+      "C021",
+      "C025",
+      "C027",
+      "C031",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0385",
+    "name": "Candidate 385",
+    "cgpa": 9.05,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C009",
+      "C011",
+      "C013",
+      "C015",
+      "C019",
+      "C024",
+      "C025",
+      "C026",
+      "C027",
+      "C029",
+      "C031",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0386",
+    "name": "Candidate 386",
+    "cgpa": 8.36,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C015",
+      "C019",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0387",
+    "name": "Candidate 387",
+    "cgpa": 6.46,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0388",
+    "name": "Candidate 388",
+    "cgpa": 7.41,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C006",
+      "C008",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0389",
+    "name": "Candidate 389",
+    "cgpa": 9.33,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C018",
+      "C020",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0390",
+    "name": "Candidate 390",
+    "cgpa": 7.11,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C005",
+      "C007",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0391",
+    "name": "Candidate 391",
+    "cgpa": 6.96,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0392",
+    "name": "Candidate 392",
+    "cgpa": 9.26,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C008",
+      "C009",
+      "C020",
+      "C023",
+      "C030",
+      "C031",
+      "C032",
+      "C034",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0393",
+    "name": "Candidate 393",
+    "cgpa": 6.81,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C005"
+    ]
+  },
+  {
+    "student_id": "S0394",
+    "name": "Candidate 394",
+    "cgpa": 7.21,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0395",
+    "name": "Candidate 395",
+    "cgpa": 6.73,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0396",
+    "name": "Candidate 396",
+    "cgpa": 7.93,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C010",
+      "C011"
+    ]
+  },
+  {
+    "student_id": "S0397",
+    "name": "Candidate 397",
+    "cgpa": 7.39,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0398",
+    "name": "Candidate 398",
+    "cgpa": 8.61,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C006",
+      "C008",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0399",
+    "name": "Candidate 399",
+    "cgpa": 6.05,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0400",
+    "name": "Candidate 400",
+    "cgpa": 7.86,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C014",
+      "C015",
+      "C016",
+      "C019",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0401",
+    "name": "Candidate 401",
+    "cgpa": 6.94,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0402",
+    "name": "Candidate 402",
+    "cgpa": 8.88,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C008",
+      "C010"
+    ]
+  },
+  {
+    "student_id": "S0403",
+    "name": "Candidate 403",
+    "cgpa": 8.16,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C008",
+      "C009",
+      "C010",
+      "C013",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0404",
+    "name": "Candidate 404",
+    "cgpa": 7.98,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0405",
+    "name": "Candidate 405",
+    "cgpa": 9.1,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C006",
+      "C008",
+      "C014",
+      "C015",
+      "C016",
+      "C017",
+      "C021",
+      "C024",
+      "C025",
+      "C028",
+      "C030",
+      "C031",
+      "C032",
+      "C033",
+      "C034",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0406",
+    "name": "Candidate 406",
+    "cgpa": 9.42,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C005",
+      "C006",
+      "C015",
+      "C019",
+      "C020",
+      "C021",
+      "C029",
+      "C030",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0407",
+    "name": "Candidate 407",
+    "cgpa": 9.0,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C011",
+      "C016",
+      "C025",
+      "C026",
+      "C027",
+      "C028",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0408",
+    "name": "Candidate 408",
+    "cgpa": 6.64,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0409",
+    "name": "Candidate 409",
+    "cgpa": 9.82,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C008",
+      "C010",
+      "C015",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0410",
+    "name": "Candidate 410",
+    "cgpa": 9.17,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C011",
+      "C012",
+      "C017",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0411",
+    "name": "Candidate 411",
+    "cgpa": 8.83,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0412",
+    "name": "Candidate 412",
+    "cgpa": 9.14,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0413",
+    "name": "Candidate 413",
+    "cgpa": 6.97,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0414",
+    "name": "Candidate 414",
+    "cgpa": 7.66,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C022",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0415",
+    "name": "Candidate 415",
+    "cgpa": 8.77,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C013",
+      "C015",
+      "C017",
+      "C020",
+      "C021",
+      "C023",
+      "C025",
+      "C028",
+      "C030",
+      "C032",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0416",
+    "name": "Candidate 416",
+    "cgpa": 8.88,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C022",
+      "C026",
+      "C027",
+      "C028"
+    ]
+  },
+  {
+    "student_id": "S0417",
+    "name": "Candidate 417",
+    "cgpa": 9.38,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C007",
+      "C017",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0418",
+    "name": "Candidate 418",
+    "cgpa": 9.24,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0419",
+    "name": "Candidate 419",
+    "cgpa": 6.45,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0420",
+    "name": "Candidate 420",
+    "cgpa": 6.6,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0421",
+    "name": "Candidate 421",
+    "cgpa": 6.39,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0422",
+    "name": "Candidate 422",
+    "cgpa": 7.46,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C020",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0423",
+    "name": "Candidate 423",
+    "cgpa": 8.47,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C007",
+      "C008",
+      "C009",
+      "C013",
+      "C027",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0424",
+    "name": "Candidate 424",
+    "cgpa": 9.64,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C008",
+      "C010",
+      "C014",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0425",
+    "name": "Candidate 425",
+    "cgpa": 9.9,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C010",
+      "C014",
+      "C016",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0426",
+    "name": "Candidate 426",
+    "cgpa": 6.52,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0427",
+    "name": "Candidate 427",
+    "cgpa": 8.17,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C007",
+      "C017",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0428",
+    "name": "Candidate 428",
+    "cgpa": 7.73,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C005",
+      "C015",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0429",
+    "name": "Candidate 429",
+    "cgpa": 7.08,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0430",
+    "name": "Candidate 430",
+    "cgpa": 6.25,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0431",
+    "name": "Candidate 431",
+    "cgpa": 9.34,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0432",
+    "name": "Candidate 432",
+    "cgpa": 8.54,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C006",
+      "C009",
+      "C010",
+      "C013",
+      "C014",
+      "C015",
+      "C018",
+      "C022",
+      "C026",
+      "C027",
+      "C028",
+      "C031"
+    ]
+  },
+  {
+    "student_id": "S0433",
+    "name": "Candidate 433",
+    "cgpa": 8.31,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C008",
+      "C010",
+      "C011",
+      "C015",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0434",
+    "name": "Candidate 434",
+    "cgpa": 9.05,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C008",
+      "C011",
+      "C015",
+      "C019",
+      "C025",
+      "C029",
+      "C030",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0435",
+    "name": "Candidate 435",
+    "cgpa": 9.08,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C009",
+      "C013",
+      "C021",
+      "C024",
+      "C030",
+      "C031",
+      "C034",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0436",
+    "name": "Candidate 436",
+    "cgpa": 9.81,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C008",
+      "C015",
+      "C018",
+      "C019",
+      "C020",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0437",
+    "name": "Candidate 437",
+    "cgpa": 8.43,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C006",
+      "C008",
+      "C009",
+      "C015",
+      "C022",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0438",
+    "name": "Candidate 438",
+    "cgpa": 6.76,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0439",
+    "name": "Candidate 439",
+    "cgpa": 9.65,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C010",
+      "C012",
+      "C013",
+      "C016",
+      "C025",
+      "C026",
+      "C027",
+      "C029",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0440",
+    "name": "Candidate 440",
+    "cgpa": 9.06,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0441",
+    "name": "Candidate 441",
+    "cgpa": 6.91,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0442",
+    "name": "Candidate 442",
+    "cgpa": 7.73,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C013",
+      "C019",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0443",
+    "name": "Candidate 443",
+    "cgpa": 7.4,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0444",
+    "name": "Candidate 444",
+    "cgpa": 9.56,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C008",
+      "C016",
+      "C019",
+      "C020",
+      "C026",
+      "C027",
+      "C029",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0445",
+    "name": "Candidate 445",
+    "cgpa": 6.12,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0446",
+    "name": "Candidate 446",
+    "cgpa": 6.5,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0447",
+    "name": "Candidate 447",
+    "cgpa": 7.63,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C004",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0448",
+    "name": "Candidate 448",
+    "cgpa": 6.25,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0449",
+    "name": "Candidate 449",
+    "cgpa": 6.42,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0450",
+    "name": "Candidate 450",
+    "cgpa": 8.63,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C013",
+      "C014",
+      "C016",
+      "C020",
+      "C021",
+      "C025",
+      "C030",
+      "C031",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0451",
+    "name": "Candidate 451",
+    "cgpa": 8.35,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0452",
+    "name": "Candidate 452",
+    "cgpa": 8.86,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C008",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0453",
+    "name": "Candidate 453",
+    "cgpa": 7.6,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C014",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0454",
+    "name": "Candidate 454",
+    "cgpa": 7.8,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C010",
+      "C012",
+      "C014",
+      "C018",
+      "C019",
+      "C020",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0455",
+    "name": "Candidate 455",
+    "cgpa": 7.52,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C011",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0456",
+    "name": "Candidate 456",
+    "cgpa": 8.69,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C007",
+      "C008",
+      "C014",
+      "C016",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0457",
+    "name": "Candidate 457",
+    "cgpa": 9.11,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C012",
+      "C014",
+      "C016",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0458",
+    "name": "Candidate 458",
+    "cgpa": 8.53,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C011",
+      "C012",
+      "C013",
+      "C019",
+      "C020",
+      "C028",
+      "C030",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0459",
+    "name": "Candidate 459",
+    "cgpa": 8.89,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0460",
+    "name": "Candidate 460",
+    "cgpa": 6.59,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0461",
+    "name": "Candidate 461",
+    "cgpa": 7.73,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C013",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0462",
+    "name": "Candidate 462",
+    "cgpa": 8.46,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C013",
+      "C015",
+      "C018",
+      "C020",
+      "C021",
+      "C022",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0463",
+    "name": "Candidate 463",
+    "cgpa": 7.55,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C007",
+      "C013",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0464",
+    "name": "Candidate 464",
+    "cgpa": 7.48,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C011"
+    ]
+  },
+  {
+    "student_id": "S0465",
+    "name": "Candidate 465",
+    "cgpa": 9.78,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C007",
+      "C009",
+      "C014",
+      "C019",
+      "C022",
+      "C026",
+      "C028",
+      "C030",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0466",
+    "name": "Candidate 466",
+    "cgpa": 8.26,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C006",
+      "C011",
+      "C015",
+      "C016",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0467",
+    "name": "Candidate 467",
+    "cgpa": 8.84,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C006",
+      "C009",
+      "C011",
+      "C015",
+      "C020",
+      "C022",
+      "C024",
+      "C025",
+      "C028",
+      "C030",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0468",
+    "name": "Candidate 468",
+    "cgpa": 6.75,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0469",
+    "name": "Candidate 469",
+    "cgpa": 6.25,
+    "branch": "CSE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0470",
+    "name": "Candidate 470",
+    "cgpa": 7.86,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C007",
+      "C008",
+      "C015",
+      "C019",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0471",
+    "name": "Candidate 471",
+    "cgpa": 6.93,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0472",
+    "name": "Candidate 472",
+    "cgpa": 8.83,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C015",
+      "C019",
+      "C025",
+      "C031"
+    ]
+  },
+  {
+    "student_id": "S0473",
+    "name": "Candidate 473",
+    "cgpa": 8.73,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C009",
+      "C013",
+      "C019",
+      "C021",
+      "C025",
+      "C026",
+      "C029",
+      "C030",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0474",
+    "name": "Candidate 474",
+    "cgpa": 9.52,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C009",
+      "C026",
+      "C027",
+      "C028",
+      "C029",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0475",
+    "name": "Candidate 475",
+    "cgpa": 9.33,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0476",
+    "name": "Candidate 476",
+    "cgpa": 7.8,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C013",
+      "C014",
+      "C017",
+      "C022",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0477",
+    "name": "Candidate 477",
+    "cgpa": 9.77,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C008",
+      "C011",
+      "C022",
+      "C027",
+      "C029",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0478",
+    "name": "Candidate 478",
+    "cgpa": 6.51,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0479",
+    "name": "Candidate 479",
+    "cgpa": 8.55,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0480",
+    "name": "Candidate 480",
+    "cgpa": 6.58,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0481",
+    "name": "Candidate 481",
+    "cgpa": 7.85,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C011",
+      "C015",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0482",
+    "name": "Candidate 482",
+    "cgpa": 9.19,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C010",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0483",
+    "name": "Candidate 483",
+    "cgpa": 7.89,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C016",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0484",
+    "name": "Candidate 484",
+    "cgpa": 8.57,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C009",
+      "C015",
+      "C026",
+      "C027",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0485",
+    "name": "Candidate 485",
+    "cgpa": 8.25,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C008",
+      "C010",
+      "C011",
+      "C014",
+      "C015",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0486",
+    "name": "Candidate 486",
+    "cgpa": 8.53,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C014",
+      "C021",
+      "C028",
+      "C031",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0487",
+    "name": "Candidate 487",
+    "cgpa": 6.26,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0488",
+    "name": "Candidate 488",
+    "cgpa": 9.55,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C006",
+      "C009",
+      "C014",
+      "C015",
+      "C018",
+      "C019",
+      "C020",
+      "C021",
+      "C022",
+      "C025",
+      "C031",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0489",
+    "name": "Candidate 489",
+    "cgpa": 8.78,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C008",
+      "C012",
+      "C017",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0490",
+    "name": "Candidate 490",
+    "cgpa": 9.35,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C024",
+      "C031"
+    ]
+  },
+  {
+    "student_id": "S0491",
+    "name": "Candidate 491",
+    "cgpa": 9.43,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C008",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0492",
+    "name": "Candidate 492",
+    "cgpa": 7.93,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C009",
+      "C013",
+      "C016",
+      "C017",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0493",
+    "name": "Candidate 493",
+    "cgpa": 8.41,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C010",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0494",
+    "name": "Candidate 494",
+    "cgpa": 6.03,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0495",
+    "name": "Candidate 495",
+    "cgpa": 6.98,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0496",
+    "name": "Candidate 496",
+    "cgpa": 6.63,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0497",
+    "name": "Candidate 497",
+    "cgpa": 6.52,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0498",
+    "name": "Candidate 498",
+    "cgpa": 7.87,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C015",
+      "C018",
+      "C019",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0499",
+    "name": "Candidate 499",
+    "cgpa": 9.24,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C012",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0500",
+    "name": "Candidate 500",
+    "cgpa": 6.77,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0501",
+    "name": "Candidate 501",
+    "cgpa": 6.58,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0502",
+    "name": "Candidate 502",
+    "cgpa": 7.66,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C014",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0503",
+    "name": "Candidate 503",
+    "cgpa": 7.42,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0504",
+    "name": "Candidate 504",
+    "cgpa": 6.43,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0505",
+    "name": "Candidate 505",
+    "cgpa": 8.89,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C011",
+      "C015",
+      "C018",
+      "C021",
+      "C026",
+      "C027",
+      "C028",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0506",
+    "name": "Candidate 506",
+    "cgpa": 7.43,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C012",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0507",
+    "name": "Candidate 507",
+    "cgpa": 8.89,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C012",
+      "C014",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0508",
+    "name": "Candidate 508",
+    "cgpa": 8.0,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C014",
+      "C018",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0509",
+    "name": "Candidate 509",
+    "cgpa": 9.62,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C006",
+      "C010",
+      "C013",
+      "C014",
+      "C016",
+      "C020",
+      "C024",
+      "C025",
+      "C026",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0510",
+    "name": "Candidate 510",
+    "cgpa": 8.44,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C008",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0511",
+    "name": "Candidate 511",
+    "cgpa": 6.37,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0512",
+    "name": "Candidate 512",
+    "cgpa": 6.69,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0513",
+    "name": "Candidate 513",
+    "cgpa": 7.54,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C008",
+      "C018",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0514",
+    "name": "Candidate 514",
+    "cgpa": 6.43,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0515",
+    "name": "Candidate 515",
+    "cgpa": 6.33,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0516",
+    "name": "Candidate 516",
+    "cgpa": 9.09,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C011",
+      "C013",
+      "C015",
+      "C016",
+      "C020",
+      "C022",
+      "C024",
+      "C027",
+      "C029",
+      "C030",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0517",
+    "name": "Candidate 517",
+    "cgpa": 9.43,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C008",
+      "C010",
+      "C012",
+      "C017",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0518",
+    "name": "Candidate 518",
+    "cgpa": 7.67,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C007",
+      "C008",
+      "C016",
+      "C018",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0519",
+    "name": "Candidate 519",
+    "cgpa": 7.25,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0520",
+    "name": "Candidate 520",
+    "cgpa": 6.5,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0521",
+    "name": "Candidate 521",
+    "cgpa": 8.35,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C019",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0522",
+    "name": "Candidate 522",
+    "cgpa": 8.18,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C007",
+      "C008",
+      "C015",
+      "C017",
+      "C019",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0523",
+    "name": "Candidate 523",
+    "cgpa": 8.74,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C015",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0524",
+    "name": "Candidate 524",
+    "cgpa": 6.43,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0525",
+    "name": "Candidate 525",
+    "cgpa": 6.04,
+    "branch": "MECH",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0526",
+    "name": "Candidate 526",
+    "cgpa": 8.65,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C007",
+      "C014",
+      "C016",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0527",
+    "name": "Candidate 527",
+    "cgpa": 8.91,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0528",
+    "name": "Candidate 528",
+    "cgpa": 7.41,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C012"
+    ]
+  },
+  {
+    "student_id": "S0529",
+    "name": "Candidate 529",
+    "cgpa": 9.08,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C007",
+      "C008",
+      "C013",
+      "C016",
+      "C022",
+      "C027",
+      "C028",
+      "C030",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0530",
+    "name": "Candidate 530",
+    "cgpa": 6.84,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003"
+    ]
+  },
+  {
+    "student_id": "S0531",
+    "name": "Candidate 531",
+    "cgpa": 7.33,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C007",
+      "C008",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0532",
+    "name": "Candidate 532",
+    "cgpa": 8.45,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C008",
+      "C012",
+      "C014",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0533",
+    "name": "Candidate 533",
+    "cgpa": 8.77,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C010",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0534",
+    "name": "Candidate 534",
+    "cgpa": 9.29,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C010",
+      "C012",
+      "C014",
+      "C015",
+      "C018",
+      "C021",
+      "C027",
+      "C032",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0535",
+    "name": "Candidate 535",
+    "cgpa": 9.89,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0536",
+    "name": "Candidate 536",
+    "cgpa": 6.83,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0537",
+    "name": "Candidate 537",
+    "cgpa": 7.16,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0538",
+    "name": "Candidate 538",
+    "cgpa": 9.67,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C007",
+      "C008",
+      "C014",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0539",
+    "name": "Candidate 539",
+    "cgpa": 9.66,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C007",
+      "C011",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0540",
+    "name": "Candidate 540",
+    "cgpa": 8.72,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C009",
+      "C013",
+      "C015",
+      "C025",
+      "C030",
+      "C032",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0541",
+    "name": "Candidate 541",
+    "cgpa": 8.57,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C008",
+      "C017",
+      "C020",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0542",
+    "name": "Candidate 542",
+    "cgpa": 6.87,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C005"
+    ]
+  },
+  {
+    "student_id": "S0543",
+    "name": "Candidate 543",
+    "cgpa": 8.51,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C007",
+      "C012",
+      "C015",
+      "C016",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0544",
+    "name": "Candidate 544",
+    "cgpa": 8.23,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C008",
+      "C014",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0545",
+    "name": "Candidate 545",
+    "cgpa": 9.12,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C007",
+      "C008",
+      "C014",
+      "C018",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0546",
+    "name": "Candidate 546",
+    "cgpa": 6.6,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0547",
+    "name": "Candidate 547",
+    "cgpa": 7.77,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C012",
+      "C014",
+      "C015",
+      "C016",
+      "C019",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0548",
+    "name": "Candidate 548",
+    "cgpa": 7.02,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0549",
+    "name": "Candidate 549",
+    "cgpa": 9.74,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C006",
+      "C007",
+      "C015",
+      "C016",
+      "C018",
+      "C021",
+      "C024",
+      "C025",
+      "C030",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0550",
+    "name": "Candidate 550",
+    "cgpa": 6.54,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0551",
+    "name": "Candidate 551",
+    "cgpa": 9.72,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C008",
+      "C009",
+      "C013",
+      "C016",
+      "C018",
+      "C024",
+      "C025",
+      "C026",
+      "C027",
+      "C028",
+      "C029",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0552",
+    "name": "Candidate 552",
+    "cgpa": 6.99,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0553",
+    "name": "Candidate 553",
+    "cgpa": 9.08,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C009",
+      "C011",
+      "C012",
+      "C013",
+      "C014",
+      "C015",
+      "C016",
+      "C027",
+      "C029",
+      "C030",
+      "C032",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0554",
+    "name": "Candidate 554",
+    "cgpa": 7.77,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0555",
+    "name": "Candidate 555",
+    "cgpa": 9.58,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C009",
+      "C015",
+      "C016",
+      "C025",
+      "C026",
+      "C028",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0556",
+    "name": "Candidate 556",
+    "cgpa": 8.82,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C007",
+      "C008",
+      "C009",
+      "C010",
+      "C018",
+      "C019",
+      "C020",
+      "C028",
+      "C031",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0557",
+    "name": "Candidate 557",
+    "cgpa": 8.99,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C006",
+      "C007",
+      "C010",
+      "C011",
+      "C012",
+      "C015",
+      "C016",
+      "C017",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0558",
+    "name": "Candidate 558",
+    "cgpa": 7.77,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C013",
+      "C019",
+      "C021",
+      "C022",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0559",
+    "name": "Candidate 559",
+    "cgpa": 7.8,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C012",
+      "C013",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0560",
+    "name": "Candidate 560",
+    "cgpa": 7.69,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0561",
+    "name": "Candidate 561",
+    "cgpa": 6.67,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0562",
+    "name": "Candidate 562",
+    "cgpa": 8.73,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0563",
+    "name": "Candidate 563",
+    "cgpa": 8.97,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C006",
+      "C015",
+      "C016",
+      "C018",
+      "C019",
+      "C025",
+      "C027",
+      "C028",
+      "C029"
+    ]
+  },
+  {
+    "student_id": "S0564",
+    "name": "Candidate 564",
+    "cgpa": 9.52,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0565",
+    "name": "Candidate 565",
+    "cgpa": 7.68,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0566",
+    "name": "Candidate 566",
+    "cgpa": 7.21,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004",
+      "C008",
+      "C011",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0567",
+    "name": "Candidate 567",
+    "cgpa": 9.62,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C007",
+      "C009",
+      "C013",
+      "C014",
+      "C016",
+      "C017",
+      "C021",
+      "C022",
+      "C024",
+      "C030",
+      "C031",
+      "C032",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0568",
+    "name": "Candidate 568",
+    "cgpa": 6.31,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0569",
+    "name": "Candidate 569",
+    "cgpa": 6.97,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0570",
+    "name": "Candidate 570",
+    "cgpa": 8.65,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C014",
+      "C028",
+      "C030",
+      "C031"
+    ]
+  },
+  {
+    "student_id": "S0571",
+    "name": "Candidate 571",
+    "cgpa": 8.26,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C012",
+      "C013",
+      "C016",
+      "C018",
+      "C019",
+      "C021",
+      "C022",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0572",
+    "name": "Candidate 572",
+    "cgpa": 6.56,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0573",
+    "name": "Candidate 573",
+    "cgpa": 6.6,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0574",
+    "name": "Candidate 574",
+    "cgpa": 6.0,
+    "branch": "EEE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0575",
+    "name": "Candidate 575",
+    "cgpa": 9.43,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0576",
+    "name": "Candidate 576",
+    "cgpa": 9.2,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C012",
+      "C015",
+      "C016",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0577",
+    "name": "Candidate 577",
+    "cgpa": 9.17,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C009",
+      "C017",
+      "C023",
+      "C025",
+      "C028",
+      "C030",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0578",
+    "name": "Candidate 578",
+    "cgpa": 8.97,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C007",
+      "C011",
+      "C018",
+      "C019",
+      "C021",
+      "C026",
+      "C027",
+      "C031",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0579",
+    "name": "Candidate 579",
+    "cgpa": 9.8,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C009",
+      "C011",
+      "C015",
+      "C019",
+      "C022",
+      "C025",
+      "C028",
+      "C029",
+      "C032",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0580",
+    "name": "Candidate 580",
+    "cgpa": 6.02,
+    "branch": "MECH",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0581",
+    "name": "Candidate 581",
+    "cgpa": 8.22,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C006",
+      "C007",
+      "C022",
+      "C030",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0582",
+    "name": "Candidate 582",
+    "cgpa": 9.2,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C007",
+      "C013",
+      "C015",
+      "C019",
+      "C020",
+      "C021",
+      "C022",
+      "C024",
+      "C026",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0583",
+    "name": "Candidate 583",
+    "cgpa": 9.53,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C011",
+      "C014",
+      "C016",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0584",
+    "name": "Candidate 584",
+    "cgpa": 6.1,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0585",
+    "name": "Candidate 585",
+    "cgpa": 9.36,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C010",
+      "C011",
+      "C016",
+      "C018",
+      "C019",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0586",
+    "name": "Candidate 586",
+    "cgpa": 9.15,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C014",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0587",
+    "name": "Candidate 587",
+    "cgpa": 7.14,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0588",
+    "name": "Candidate 588",
+    "cgpa": 7.73,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C009",
+      "C015"
+    ]
+  },
+  {
+    "student_id": "S0589",
+    "name": "Candidate 589",
+    "cgpa": 6.55,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0590",
+    "name": "Candidate 590",
+    "cgpa": 7.95,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C007",
+      "C008",
+      "C013",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0591",
+    "name": "Candidate 591",
+    "cgpa": 9.55,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C006",
+      "C008",
+      "C012",
+      "C013",
+      "C025",
+      "C026",
+      "C029",
+      "C030",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0592",
+    "name": "Candidate 592",
+    "cgpa": 8.12,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C009",
+      "C014",
+      "C015",
+      "C016",
+      "C027"
+    ]
+  },
+  {
+    "student_id": "S0593",
+    "name": "Candidate 593",
+    "cgpa": 9.72,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C007",
+      "C010",
+      "C012",
+      "C014",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0594",
+    "name": "Candidate 594",
+    "cgpa": 8.8,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C004",
+      "C007",
+      "C008",
+      "C009",
+      "C011",
+      "C015",
+      "C016",
+      "C018",
+      "C022",
+      "C024",
+      "C025",
+      "C026",
+      "C028",
+      "C032",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0595",
+    "name": "Candidate 595",
+    "cgpa": 6.12,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0596",
+    "name": "Candidate 596",
+    "cgpa": 9.63,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C008",
+      "C014",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0597",
+    "name": "Candidate 597",
+    "cgpa": 7.49,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0598",
+    "name": "Candidate 598",
+    "cgpa": 7.72,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C007",
+      "C008",
+      "C014",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0599",
+    "name": "Candidate 599",
+    "cgpa": 9.23,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C008",
+      "C009",
+      "C015",
+      "C019",
+      "C020",
+      "C022",
+      "C029",
+      "C032",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0600",
+    "name": "Candidate 600",
+    "cgpa": 8.06,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C006",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0601",
+    "name": "Candidate 601",
+    "cgpa": 7.59,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C014",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0602",
+    "name": "Candidate 602",
+    "cgpa": 8.31,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C010",
+      "C017",
+      "C018",
+      "C019",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0603",
+    "name": "Candidate 603",
+    "cgpa": 9.86,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C009",
+      "C013",
+      "C015",
+      "C017",
+      "C019",
+      "C020",
+      "C021",
+      "C024",
+      "C028",
+      "C031",
+      "C034",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0604",
+    "name": "Candidate 604",
+    "cgpa": 9.7,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C008",
+      "C012",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0605",
+    "name": "Candidate 605",
+    "cgpa": 6.31,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0606",
+    "name": "Candidate 606",
+    "cgpa": 7.98,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C007",
+      "C008",
+      "C011",
+      "C018",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0607",
+    "name": "Candidate 607",
+    "cgpa": 7.83,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C010",
+      "C012",
+      "C016",
+      "C017",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0608",
+    "name": "Candidate 608",
+    "cgpa": 7.48,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003"
+    ]
+  },
+  {
+    "student_id": "S0609",
+    "name": "Candidate 609",
+    "cgpa": 7.15,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0610",
+    "name": "Candidate 610",
+    "cgpa": 6.44,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0611",
+    "name": "Candidate 611",
+    "cgpa": 9.37,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C014",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0612",
+    "name": "Candidate 612",
+    "cgpa": 7.55,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0613",
+    "name": "Candidate 613",
+    "cgpa": 8.82,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C007",
+      "C008",
+      "C010",
+      "C012",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0614",
+    "name": "Candidate 614",
+    "cgpa": 7.29,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C014",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0615",
+    "name": "Candidate 615",
+    "cgpa": 8.46,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006",
+      "C008",
+      "C010",
+      "C011",
+      "C016",
+      "C019",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0616",
+    "name": "Candidate 616",
+    "cgpa": 8.36,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C011",
+      "C013",
+      "C014",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0617",
+    "name": "Candidate 617",
+    "cgpa": 7.74,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C007",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0618",
+    "name": "Candidate 618",
+    "cgpa": 6.91,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0619",
+    "name": "Candidate 619",
+    "cgpa": 8.69,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C007",
+      "C018",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0620",
+    "name": "Candidate 620",
+    "cgpa": 7.47,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0621",
+    "name": "Candidate 621",
+    "cgpa": 7.56,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C006",
+      "C009"
+    ]
+  },
+  {
+    "student_id": "S0622",
+    "name": "Candidate 622",
+    "cgpa": 7.29,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0623",
+    "name": "Candidate 623",
+    "cgpa": 8.71,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C008",
+      "C014",
+      "C018",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0624",
+    "name": "Candidate 624",
+    "cgpa": 7.66,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0625",
+    "name": "Candidate 625",
+    "cgpa": 8.31,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C013",
+      "C014",
+      "C016",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0626",
+    "name": "Candidate 626",
+    "cgpa": 9.27,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C015",
+      "C016",
+      "C022",
+      "C027",
+      "C028",
+      "C030",
+      "C031",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0627",
+    "name": "Candidate 627",
+    "cgpa": 6.37,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0628",
+    "name": "Candidate 628",
+    "cgpa": 6.05,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0629",
+    "name": "Candidate 629",
+    "cgpa": 6.13,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0630",
+    "name": "Candidate 630",
+    "cgpa": 7.55,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C007",
+      "C012",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0631",
+    "name": "Candidate 631",
+    "cgpa": 8.39,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C007",
+      "C010",
+      "C011",
+      "C015",
+      "C017",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0632",
+    "name": "Candidate 632",
+    "cgpa": 8.29,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C006",
+      "C008",
+      "C010",
+      "C012",
+      "C013",
+      "C015",
+      "C019",
+      "C020",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0633",
+    "name": "Candidate 633",
+    "cgpa": 6.35,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0634",
+    "name": "Candidate 634",
+    "cgpa": 8.44,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C013",
+      "C016",
+      "C018",
+      "C020",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0635",
+    "name": "Candidate 635",
+    "cgpa": 7.91,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C006",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0636",
+    "name": "Candidate 636",
+    "cgpa": 8.52,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C007",
+      "C010",
+      "C012",
+      "C014",
+      "C016",
+      "C017",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0637",
+    "name": "Candidate 637",
+    "cgpa": 8.74,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C010",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0638",
+    "name": "Candidate 638",
+    "cgpa": 7.88,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C006",
+      "C007",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0639",
+    "name": "Candidate 639",
+    "cgpa": 9.68,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C003",
+      "C006",
+      "C007",
+      "C009",
+      "C013",
+      "C017",
+      "C019",
+      "C020",
+      "C021",
+      "C025",
+      "C030",
+      "C031",
+      "C032",
+      "C034",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0640",
+    "name": "Candidate 640",
+    "cgpa": 7.84,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C007",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0641",
+    "name": "Candidate 641",
+    "cgpa": 8.89,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C018",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0642",
+    "name": "Candidate 642",
+    "cgpa": 6.17,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0643",
+    "name": "Candidate 643",
+    "cgpa": 7.32,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0644",
+    "name": "Candidate 644",
+    "cgpa": 8.86,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C014",
+      "C015",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0645",
+    "name": "Candidate 645",
+    "cgpa": 8.09,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C010",
+      "C016",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0646",
+    "name": "Candidate 646",
+    "cgpa": 8.63,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C009",
+      "C013",
+      "C015",
+      "C016",
+      "C021",
+      "C026",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0647",
+    "name": "Candidate 647",
+    "cgpa": 6.57,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0648",
+    "name": "Candidate 648",
+    "cgpa": 6.31,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0649",
+    "name": "Candidate 649",
+    "cgpa": 6.09,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0650",
+    "name": "Candidate 650",
+    "cgpa": 7.0,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0651",
+    "name": "Candidate 651",
+    "cgpa": 8.1,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C008",
+      "C013",
+      "C015",
+      "C016",
+      "C017",
+      "C019",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0652",
+    "name": "Candidate 652",
+    "cgpa": 6.38,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0653",
+    "name": "Candidate 653",
+    "cgpa": 6.25,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0654",
+    "name": "Candidate 654",
+    "cgpa": 8.38,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0655",
+    "name": "Candidate 655",
+    "cgpa": 6.13,
+    "branch": "EEE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0656",
+    "name": "Candidate 656",
+    "cgpa": 8.46,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C007",
+      "C008",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0657",
+    "name": "Candidate 657",
+    "cgpa": 7.62,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C006",
+      "C007",
+      "C009",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0658",
+    "name": "Candidate 658",
+    "cgpa": 9.82,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0659",
+    "name": "Candidate 659",
+    "cgpa": 7.53,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0660",
+    "name": "Candidate 660",
+    "cgpa": 9.54,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C010",
+      "C016",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0661",
+    "name": "Candidate 661",
+    "cgpa": 8.67,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C010",
+      "C013",
+      "C014",
+      "C015",
+      "C016",
+      "C022",
+      "C025",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0662",
+    "name": "Candidate 662",
+    "cgpa": 6.27,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0663",
+    "name": "Candidate 663",
+    "cgpa": 8.64,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0664",
+    "name": "Candidate 664",
+    "cgpa": 8.83,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C008",
+      "C010",
+      "C019",
+      "C020",
+      "C022",
+      "C024",
+      "C030",
+      "C032",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0665",
+    "name": "Candidate 665",
+    "cgpa": 7.07,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0666",
+    "name": "Candidate 666",
+    "cgpa": 6.62,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0667",
+    "name": "Candidate 667",
+    "cgpa": 8.37,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0668",
+    "name": "Candidate 668",
+    "cgpa": 7.95,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C018",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0669",
+    "name": "Candidate 669",
+    "cgpa": 7.09,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0670",
+    "name": "Candidate 670",
+    "cgpa": 9.05,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0671",
+    "name": "Candidate 671",
+    "cgpa": 9.11,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C007",
+      "C012",
+      "C017",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0672",
+    "name": "Candidate 672",
+    "cgpa": 6.25,
+    "branch": "ECE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0673",
+    "name": "Candidate 673",
+    "cgpa": 6.24,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0674",
+    "name": "Candidate 674",
+    "cgpa": 8.97,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0675",
+    "name": "Candidate 675",
+    "cgpa": 6.43,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0676",
+    "name": "Candidate 676",
+    "cgpa": 7.78,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C019",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0677",
+    "name": "Candidate 677",
+    "cgpa": 9.48,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0678",
+    "name": "Candidate 678",
+    "cgpa": 6.83,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0679",
+    "name": "Candidate 679",
+    "cgpa": 6.75,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C005"
+    ]
+  },
+  {
+    "student_id": "S0680",
+    "name": "Candidate 680",
+    "cgpa": 9.08,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0681",
+    "name": "Candidate 681",
+    "cgpa": 6.08,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0682",
+    "name": "Candidate 682",
+    "cgpa": 6.79,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0683",
+    "name": "Candidate 683",
+    "cgpa": 6.78,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0684",
+    "name": "Candidate 684",
+    "cgpa": 8.31,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C008",
+      "C009",
+      "C011",
+      "C016",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0685",
+    "name": "Candidate 685",
+    "cgpa": 7.28,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0686",
+    "name": "Candidate 686",
+    "cgpa": 9.53,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C014"
+    ]
+  },
+  {
+    "student_id": "S0687",
+    "name": "Candidate 687",
+    "cgpa": 9.24,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C024",
+      "C030",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0688",
+    "name": "Candidate 688",
+    "cgpa": 8.88,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C011",
+      "C015",
+      "C016",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0689",
+    "name": "Candidate 689",
+    "cgpa": 6.78,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0690",
+    "name": "Candidate 690",
+    "cgpa": 6.39,
+    "branch": "EEE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0691",
+    "name": "Candidate 691",
+    "cgpa": 9.04,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C007",
+      "C014",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0692",
+    "name": "Candidate 692",
+    "cgpa": 9.42,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C010",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0693",
+    "name": "Candidate 693",
+    "cgpa": 8.01,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C014",
+      "C015",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0694",
+    "name": "Candidate 694",
+    "cgpa": 9.26,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C008",
+      "C016",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0695",
+    "name": "Candidate 695",
+    "cgpa": 8.02,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C003",
+      "C007",
+      "C008",
+      "C009",
+      "C013",
+      "C019",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0696",
+    "name": "Candidate 696",
+    "cgpa": 7.19,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C011"
+    ]
+  },
+  {
+    "student_id": "S0697",
+    "name": "Candidate 697",
+    "cgpa": 8.97,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C007",
+      "C008",
+      "C014",
+      "C017",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0698",
+    "name": "Candidate 698",
+    "cgpa": 8.39,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C006",
+      "C008",
+      "C014",
+      "C016",
+      "C017",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0699",
+    "name": "Candidate 699",
+    "cgpa": 8.02,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C007",
+      "C010",
+      "C011",
+      "C012",
+      "C013",
+      "C014",
+      "C016",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0700",
+    "name": "Candidate 700",
+    "cgpa": 8.25,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C008",
+      "C012",
+      "C014",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0701",
+    "name": "Candidate 701",
+    "cgpa": 9.34,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C014",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0702",
+    "name": "Candidate 702",
+    "cgpa": 7.77,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C008",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0703",
+    "name": "Candidate 703",
+    "cgpa": 7.38,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C014",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0704",
+    "name": "Candidate 704",
+    "cgpa": 9.35,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C003",
+      "C007",
+      "C013",
+      "C019",
+      "C021",
+      "C022",
+      "C024",
+      "C030",
+      "C031",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0705",
+    "name": "Candidate 705",
+    "cgpa": 9.71,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C009",
+      "C017",
+      "C019",
+      "C020",
+      "C021",
+      "C029",
+      "C030",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0706",
+    "name": "Candidate 706",
+    "cgpa": 8.94,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C015",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0707",
+    "name": "Candidate 707",
+    "cgpa": 9.26,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C016",
+      "C017",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0708",
+    "name": "Candidate 708",
+    "cgpa": 7.93,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C005",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0709",
+    "name": "Candidate 709",
+    "cgpa": 9.27,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C008",
+      "C012"
+    ]
+  },
+  {
+    "student_id": "S0710",
+    "name": "Candidate 710",
+    "cgpa": 6.1,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0711",
+    "name": "Candidate 711",
+    "cgpa": 8.46,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C006",
+      "C008",
+      "C010",
+      "C012",
+      "C015",
+      "C018",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0712",
+    "name": "Candidate 712",
+    "cgpa": 8.89,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C009",
+      "C015",
+      "C019",
+      "C020",
+      "C021",
+      "C022",
+      "C023",
+      "C028",
+      "C030",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0713",
+    "name": "Candidate 713",
+    "cgpa": 8.59,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C012",
+      "C013",
+      "C015",
+      "C016",
+      "C019",
+      "C020",
+      "C022",
+      "C027",
+      "C030",
+      "C031"
+    ]
+  },
+  {
+    "student_id": "S0714",
+    "name": "Candidate 714",
+    "cgpa": 7.88,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0715",
+    "name": "Candidate 715",
+    "cgpa": 9.51,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C007",
+      "C008",
+      "C009",
+      "C017",
+      "C030",
+      "C033",
+      "C035"
+    ]
+  },
+  {
+    "student_id": "S0716",
+    "name": "Candidate 716",
+    "cgpa": 8.18,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C006",
+      "C008",
+      "C014",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0717",
+    "name": "Candidate 717",
+    "cgpa": 7.68,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C013",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0718",
+    "name": "Candidate 718",
+    "cgpa": 6.47,
+    "branch": "CSE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0719",
+    "name": "Candidate 719",
+    "cgpa": 6.97,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C004",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0720",
+    "name": "Candidate 720",
+    "cgpa": 7.57,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0721",
+    "name": "Candidate 721",
+    "cgpa": 8.47,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C005",
+      "C008",
+      "C009",
+      "C011",
+      "C012",
+      "C013",
+      "C018",
+      "C019",
+      "C027"
+    ]
+  },
+  {
+    "student_id": "S0722",
+    "name": "Candidate 722",
+    "cgpa": 7.72,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C008",
+      "C014",
+      "C017",
+      "C019",
+      "C020",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0723",
+    "name": "Candidate 723",
+    "cgpa": 7.77,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0724",
+    "name": "Candidate 724",
+    "cgpa": 8.59,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004",
+      "C007",
+      "C008",
+      "C010",
+      "C016",
+      "C022",
+      "C027",
+      "C030",
+      "C031"
+    ]
+  },
+  {
+    "student_id": "S0725",
+    "name": "Candidate 725",
+    "cgpa": 8.23,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C016",
+      "C021",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0726",
+    "name": "Candidate 726",
+    "cgpa": 8.5,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C009",
+      "C011",
+      "C015",
+      "C019",
+      "C022",
+      "C032"
+    ]
+  },
+  {
+    "student_id": "S0727",
+    "name": "Candidate 727",
+    "cgpa": 9.56,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C007",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0728",
+    "name": "Candidate 728",
+    "cgpa": 6.45,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0729",
+    "name": "Candidate 729",
+    "cgpa": 9.73,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C015",
+      "C018",
+      "C019",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0730",
+    "name": "Candidate 730",
+    "cgpa": 9.14,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C007",
+      "C014",
+      "C015",
+      "C016",
+      "C019",
+      "C020",
+      "C023",
+      "C024",
+      "C029",
+      "C031",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0731",
+    "name": "Candidate 731",
+    "cgpa": 8.35,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C006",
+      "C007",
+      "C009",
+      "C012",
+      "C013",
+      "C014",
+      "C020",
+      "C021",
+      "C027"
+    ]
+  },
+  {
+    "student_id": "S0732",
+    "name": "Candidate 732",
+    "cgpa": 8.51,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C013",
+      "C014",
+      "C019",
+      "C020",
+      "C026",
+      "C027",
+      "C028",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0733",
+    "name": "Candidate 733",
+    "cgpa": 8.44,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C014",
+      "C015",
+      "C016",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0734",
+    "name": "Candidate 734",
+    "cgpa": 6.42,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0735",
+    "name": "Candidate 735",
+    "cgpa": 7.61,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C019",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0736",
+    "name": "Candidate 736",
+    "cgpa": 7.6,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C007",
+      "C012",
+      "C014",
+      "C016",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0737",
+    "name": "Candidate 737",
+    "cgpa": 9.39,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C014",
+      "C015",
+      "C019",
+      "C024",
+      "C032",
+      "C033"
+    ]
+  },
+  {
+    "student_id": "S0738",
+    "name": "Candidate 738",
+    "cgpa": 6.53,
+    "branch": "MECH",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0739",
+    "name": "Candidate 739",
+    "cgpa": 9.85,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C003",
+      "C011",
+      "C012",
+      "C013",
+      "C015",
+      "C021",
+      "C025",
+      "C028",
+      "C030",
+      "C031",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0740",
+    "name": "Candidate 740",
+    "cgpa": 8.03,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008",
+      "C015",
+      "C018",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0741",
+    "name": "Candidate 741",
+    "cgpa": 9.53,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C012",
+      "C014",
+      "C016",
+      "C017",
+      "C021",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0742",
+    "name": "Candidate 742",
+    "cgpa": 7.75,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C010",
+      "C012",
+      "C017",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0743",
+    "name": "Candidate 743",
+    "cgpa": 8.44,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C005",
+      "C006",
+      "C010",
+      "C014",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0744",
+    "name": "Candidate 744",
+    "cgpa": 7.51,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C012",
+      "C014",
+      "C018",
+      "C019",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0745",
+    "name": "Candidate 745",
+    "cgpa": 8.11,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C015",
+      "C023",
+      "C030"
+    ]
+  },
+  {
+    "student_id": "S0746",
+    "name": "Candidate 746",
+    "cgpa": 6.24,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0747",
+    "name": "Candidate 747",
+    "cgpa": 6.24,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0748",
+    "name": "Candidate 748",
+    "cgpa": 8.98,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C014",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0749",
+    "name": "Candidate 749",
+    "cgpa": 6.67,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001"
+    ]
+  },
+  {
+    "student_id": "S0750",
+    "name": "Candidate 750",
+    "cgpa": 7.81,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C014",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0751",
+    "name": "Candidate 751",
+    "cgpa": 6.72,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0752",
+    "name": "Candidate 752",
+    "cgpa": 9.33,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C006",
+      "C008",
+      "C010",
+      "C011",
+      "C013",
+      "C014",
+      "C019",
+      "C020",
+      "C021",
+      "C025",
+      "C026",
+      "C027",
+      "C028",
+      "C032",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0753",
+    "name": "Candidate 753",
+    "cgpa": 7.74,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0754",
+    "name": "Candidate 754",
+    "cgpa": 8.23,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004",
+      "C007",
+      "C013",
+      "C014",
+      "C021",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0755",
+    "name": "Candidate 755",
+    "cgpa": 7.85,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C019",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0756",
+    "name": "Candidate 756",
+    "cgpa": 7.1,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0757",
+    "name": "Candidate 757",
+    "cgpa": 6.31,
+    "branch": "MECH",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0758",
+    "name": "Candidate 758",
+    "cgpa": 7.74,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C010",
+      "C012",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0759",
+    "name": "Candidate 759",
+    "cgpa": 7.23,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0760",
+    "name": "Candidate 760",
+    "cgpa": 8.82,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C011",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0761",
+    "name": "Candidate 761",
+    "cgpa": 7.75,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C011",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0762",
+    "name": "Candidate 762",
+    "cgpa": 7.99,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C005",
+      "C007",
+      "C009",
+      "C014",
+      "C015",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0763",
+    "name": "Candidate 763",
+    "cgpa": 6.62,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0764",
+    "name": "Candidate 764",
+    "cgpa": 7.76,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006"
+    ]
+  },
+  {
+    "student_id": "S0765",
+    "name": "Candidate 765",
+    "cgpa": 9.19,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C011",
+      "C014",
+      "C018",
+      "C021",
+      "C025",
+      "C033",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0766",
+    "name": "Candidate 766",
+    "cgpa": 8.22,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C007",
+      "C009",
+      "C013",
+      "C014",
+      "C015",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0767",
+    "name": "Candidate 767",
+    "cgpa": 6.44,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002"
+    ]
+  },
+  {
+    "student_id": "S0768",
+    "name": "Candidate 768",
+    "cgpa": 7.05,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0769",
+    "name": "Candidate 769",
+    "cgpa": 7.82,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008",
+      "C013",
+      "C014",
+      "C016",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0770",
+    "name": "Candidate 770",
+    "cgpa": 9.71,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0771",
+    "name": "Candidate 771",
+    "cgpa": 8.26,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C008",
+      "C012",
+      "C018",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0772",
+    "name": "Candidate 772",
+    "cgpa": 6.54,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C004"
+    ]
+  },
+  {
+    "student_id": "S0773",
+    "name": "Candidate 773",
+    "cgpa": 9.86,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006",
+      "C007",
+      "C014",
+      "C018"
+    ]
+  },
+  {
+    "student_id": "S0774",
+    "name": "Candidate 774",
+    "cgpa": 8.14,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C003",
+      "C004",
+      "C005",
+      "C007",
+      "C016",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0775",
+    "name": "Candidate 775",
+    "cgpa": 6.42,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0776",
+    "name": "Candidate 776",
+    "cgpa": 7.18,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0777",
+    "name": "Candidate 777",
+    "cgpa": 9.71,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C003",
+      "C005",
+      "C006",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0778",
+    "name": "Candidate 778",
+    "cgpa": 7.0,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C007"
+    ]
+  },
+  {
+    "student_id": "S0779",
+    "name": "Candidate 779",
+    "cgpa": 7.91,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C007",
+      "C011",
+      "C015",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0780",
+    "name": "Candidate 780",
+    "cgpa": 8.39,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C007",
+      "C008",
+      "C016",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0781",
+    "name": "Candidate 781",
+    "cgpa": 6.78,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0782",
+    "name": "Candidate 782",
+    "cgpa": 6.87,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0783",
+    "name": "Candidate 783",
+    "cgpa": 9.82,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C005",
+      "C006",
+      "C014",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0784",
+    "name": "Candidate 784",
+    "cgpa": 7.65,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C009",
+      "C011",
+      "C013",
+      "C016"
+    ]
+  },
+  {
+    "student_id": "S0785",
+    "name": "Candidate 785",
+    "cgpa": 9.79,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C010",
+      "C012",
+      "C016",
+      "C018",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0786",
+    "name": "Candidate 786",
+    "cgpa": 7.85,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C006",
+      "C010",
+      "C017",
+      "C021"
+    ]
+  },
+  {
+    "student_id": "S0787",
+    "name": "Candidate 787",
+    "cgpa": 7.61,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C008",
+      "C019"
+    ]
+  },
+  {
+    "student_id": "S0788",
+    "name": "Candidate 788",
+    "cgpa": 9.47,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C015",
+      "C016",
+      "C017",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0789",
+    "name": "Candidate 789",
+    "cgpa": 9.59,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C014",
+      "C017"
+    ]
+  },
+  {
+    "student_id": "S0790",
+    "name": "Candidate 790",
+    "cgpa": 6.98,
+    "branch": "ISE",
+    "shortlisted_by": [
+      "C004",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0791",
+    "name": "Candidate 791",
+    "cgpa": 9.79,
+    "branch": "ECE",
+    "shortlisted_by": [
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C009",
+      "C014",
+      "C019",
+      "C022",
+      "C028",
+      "C031",
+      "C034"
+    ]
+  },
+  {
+    "student_id": "S0792",
+    "name": "Candidate 792",
+    "cgpa": 7.06,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0793",
+    "name": "Candidate 793",
+    "cgpa": 6.26,
+    "branch": "ISE",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0794",
+    "name": "Candidate 794",
+    "cgpa": 7.77,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C002",
+      "C004",
+      "C005",
+      "C006",
+      "C020",
+      "C023"
+    ]
+  },
+  {
+    "student_id": "S0795",
+    "name": "Candidate 795",
+    "cgpa": 7.41,
+    "branch": "CSE",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C005",
+      "C006",
+      "C008",
+      "C011",
+      "C020",
+      "C022"
+    ]
+  },
+  {
+    "student_id": "S0796",
+    "name": "Candidate 796",
+    "cgpa": 9.81,
+    "branch": "CIVIL",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C006",
+      "C010",
+      "C012",
+      "C014",
+      "C017",
+      "C020"
+    ]
+  },
+  {
+    "student_id": "S0797",
+    "name": "Candidate 797",
+    "cgpa": 7.05,
+    "branch": "MECH",
+    "shortlisted_by": [
+      "C001",
+      "C002",
+      "C003",
+      "C004",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0798",
+    "name": "Candidate 798",
+    "cgpa": 6.01,
+    "branch": "CIVIL",
+    "shortlisted_by": []
+  },
+  {
+    "student_id": "S0799",
+    "name": "Candidate 799",
+    "cgpa": 7.2,
+    "branch": "EEE",
+    "shortlisted_by": [
+      "C003",
+      "C004",
+      "C006",
+      "C007",
+      "C008"
+    ]
+  },
+  {
+    "student_id": "S0800",
+    "name": "Candidate 800",
+    "cgpa": 6.09,
+    "branch": "ISE",
+    "shortlisted_by": []
+  }
+]
